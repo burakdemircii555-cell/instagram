@@ -43,7 +43,9 @@ Görseller **tamamen bizim üretimimiz:** grafikler, istatistik kartları, takti
 
 ## 3. Profil kurulumu
 
-**İsim önerileri** (Instagram'da müsait olup olmadığını sen kontrol et):
+**Kesin karar (CEO, 12 Aralık 2026):** Kurulum kiti `marka/PROFIL_KITI.md`, profil fotoğrafı `marka/profil_fotografi.png`. Ana kullanıcı adı @uzatmadakikasi.
+
+**İlk isim önerileri** (arşiv):
 - @uzatmadakikasi
 - @futboldosyasi
 - @90arti (90+)
