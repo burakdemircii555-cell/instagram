@@ -52,11 +52,16 @@ def main():
         print(f"{ad}: üretiliyor (tohum {tohum})")
         indir(b["gorsel_tarif"], tohum, yol)
         b["gorsel"] = os.path.relpath(yol, jdir)
+        kaydet(a.json, spec)  # her görselden sonra kaydet: sonraki biri başarısız olsa da kayıt kaybolmaz
         time.sleep(3)  # ücretsiz servise nazik ol
-    with open(a.json, "w", encoding="utf-8") as f:
+    kaydet(a.json, spec)
+    print("tamam:", klasor)
+
+
+def kaydet(yol, spec):
+    with open(yol, "w", encoding="utf-8") as f:
         json.dump(spec, f, ensure_ascii=False, indent=2)
         f.write("\n")
-    print("tamam:", klasor)
 
 
 if __name__ == "__main__":
