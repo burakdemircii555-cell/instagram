@@ -6,3 +6,4 @@ Her hafta en az 1 deney. İstatistik gelince sonuç yazılır; işe yarayan kal�
 |---|---|---|---|---|---|
 | 2026-51 | Hareketli AI arka plan + seslendirme + fon müziği (eski sade grafik yerine) | Gerçekçi görsel ve ses, izlenme süresini artırır | #02-#05 | Ortalama izlenme süresi, tamamlama oranı | İstatistik bekleniyor |
 | 2026-51 | Günlük üretim (videoyu yayın günü, taze gündemle yapmak) | Gündeme yakın video daha çok keşfete düşer | #02-#05 güncellemeleri | Keşfet erişimi, paylaşım | İstatistik bekleniyor |
+| 2026-51 | Kanal fragmanı: ilk 4 videonun en iyi anlarından 12-15 sn, profilde sabit | Profil ziyaretçisini takipçiye çevirir | Hafta sonu (Paz sonrası) | Profil ziyareti → takip oranı | Hafta sonunda üretilecek |
