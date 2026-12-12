@@ -3,11 +3,7 @@
 Hesabı açarken bu sırayı izle. Kopyalanacak metinler kutuların içinde.
 
 ## 1. Kullanıcı adı
-```
-uzatmadakikasi
-```
-Alınmışsa sırayla dene: `uzatmadakikasi.tr` · `uzatma.dakikasi` · `uzatmadakikasi90`
-(Videolarda "UZATMA DAKİKASI" yazıyor; kullanıcı adı ne olursa olsun marka aynı kalır. Hangisini aldığını bana yaz.)
+**Açılan hesap: @uzatmadakikasi90** (12 Aralık 2026). Videolarda marka "UZATMA DAKİKASI" olarak kalır.
 
 ## 2. Ad (profilde kalın görünen, aramada çıkan alan; en fazla 30 karakter)
 ```

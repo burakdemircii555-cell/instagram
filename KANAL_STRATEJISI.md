@@ -43,7 +43,7 @@ Görseller **tamamen bizim üretimimiz:** grafikler, istatistik kartları, takti
 
 ## 3. Profil kurulumu
 
-**Kesin karar (CEO, 12 Aralık 2026):** Kurulum kiti `marka/PROFIL_KITI.md`, profil fotoğrafı `marka/profil_fotografi.png`. Ana kullanıcı adı @uzatmadakikasi.
+**Kesin karar (CEO, 12 Aralık 2026):** Kurulum kiti `marka/PROFIL_KITI.md`, profil fotoğrafı `marka/profil_fotografi.png`. **Hesap açıldı: @uzatmadakikasi90** (12 Aralık 2026).
 
 **İlk isim önerileri** (arşiv):
 - @uzatmadakikasi

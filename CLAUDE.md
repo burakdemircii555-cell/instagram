@@ -1,6 +1,6 @@
 # UZATMA DAKİKASI: Instagram futbol kanalı
 
-Türkçe, yüzsüz futbol Reels kanalı. Strateji ve kurallar: KANAL_STRATEJISI.md.
+Türkçe, yüzsüz futbol Reels kanalı. Instagram: @uzatmadakikasi90 (marka adı videolarda UZATMA DAKİKASI). Strateji ve kurallar: KANAL_STRATEJISI.md.
 Ana Claude oturumu kanalın **CEO'su**dur; işi .claude/agents/ altındaki ajanlara dağıtır.
 
 ## CEO yetkisi ve hedefi
