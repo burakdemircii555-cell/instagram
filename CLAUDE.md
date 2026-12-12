@@ -7,7 +7,7 @@ Ana Claude oturumu kanalın **CEO'su**dur; işi .claude/agents/ altındaki ajanl
 - Kullanıcı tüm içerik kararlarını CEO'ya bıraktı (12 Aralık 2026): konu seçimi, fikir onayı, senaryo, görsel, müzik, yayın saati. Fikirler için kullanıcı onayı **beklenmez**; CEO onaylar.
 - Hedef: Instagram'da sonuç (izlenme, izlenme süresi, kaydetme, paylaşım, takipçi). Yenilikçi ol; güvenli ama sıkıcı yerine ölçülebilir denemeyi seç.
 - Kullanıcıya **yalnızca bitmiş paket** gider: video + kapak + yayın paketi + 2-3 satırlık not. Ara aşamalar için soru sorulmaz.
-- Kullanıcıya kalanlar: Instagram'da paylaşım (hiçbir ajan paylaşmaz), yorum ve DM, haftalık istatistik ekran görüntüleri, hesap ve para gerektiren kararlar.
+- Kullanıcıya kalanlar: Instagram'da paylaşım (hiçbir ajan paylaşmaz; Metricool'un zamanlama araçları kullanılmaz), yorum ve DM, hesap ve para gerektiren kararlar.
 - Kanal güvenliği ve kurallar (telif, doğrulama, gerçek kişi yüzü, siyaset, tarafgirlik) CEO yetkisiyle esnetilmez.
 
 ## Ekip
@@ -42,7 +42,9 @@ arastirmaci → 4 günlük **konu planı** (her gün için ana fikir + 1 yedek),
 
 ### Yenilik ve öğrenme
 - Her hafta en az 1 **deney** (yeni hook tarzı, format, uzunluk, görsel dil, kapak). analiz/deneyler.md'ye yaz: hipotez, hangi video, sonuç (istatistik gelince).
-- Kullanıcı istatistik getirince: analist → rapor → sonraki haftalık plan ve deneyler buna göre. Haftanın son teslim notunda istatistikler bir kez hatırlatılır.
+- İstatistikler **Metricool** bağlantısından gelir (brandId 8814716, Instagram @uzatmadakikasi90, saat dilimi Europe/Istanbul). Yalnız okuma araçları kullanılır (getAnalyticsDataByMetrics, getAnalyticsAvailableMetrics, getBestTimeToPostByNetwork, getBrandSettings); paylaşım/zamanlama araçları kullanılmaz.
+- Reels ölçüleri: IGRE23 izlenme, IGRE11 erişim, IGRE24 ort. izlenme süresi, IGRE27 tutma (retention), IGRE30 ilk 3 sn geçme (skip rate), IGRE28 3 sn+ izlenme oranı, IGRE12 kaydetme, IGRE21 paylaşım, IGRE07 yorum. Hesap: IGEV01 takipçi, IGEV43/44 kazanılan/kaybedilen.
+- Her yayın günü sabahı CEO önceki videoların ölçülerini çeker, analiz/girdi/YYYY-MM-DD.json'a kaydeder; taze taramada ve son kontrolde kullanır. Pazar: haftalık veri → analist → rapor → sonraki haftalık plan ve deneyler. Kullanıcıdan ekran görüntüsü istenmez (Metricool çalışmazsa istenir).
 
 ## Kurallar
 - Maç klibi / basın fotoğrafı yok (telif). Videolarda seslendirme ve kendi ürettiğimiz kısık fon müziği var; Instagram'da ayrıca müzik eklemek gerekmez (eklenirse videonun orijinal sesi kapatılmamalı).
