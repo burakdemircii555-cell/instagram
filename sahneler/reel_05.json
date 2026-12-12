@@ -1,0 +1,12 @@
+{
+  "marka": "UZATMA DAKİKASI",
+  "sure_sahne": 6,
+  "hook": {"ust": "20 YILLIK", "vurgu": "TARTIŞMA", "alt": "sadece kesin rakamlarla", "ses": "Yirmi yıllık tartışma. Yorum yok, sadece kesinleşmiş rakamlar."},
+  "sahneler": [
+    {"rozet": "ŞL", "baslik": "ŞAMPİYONLAR LİGİ", "satir1": "Messi 4: 2006, 2009, 2011, 2015", "satir2": "Ronaldo 5: 2008, 2014, 2016, 2017, 2018", "alt_bilgi": "BARCELONA | M. UNITED + REAL MADRID", "ses": "Şampiyonlar Ligi'nde Messi dört, Ronaldo beş kez kupayı kazandı."},
+    {"rozet": "MİLLİ", "baslik": "MİLLİ TAKIM", "satir1": "Ronaldo: 1 EURO + 2 Uluslar Ligi", "satir2": "Messi: 1 Dünya Kupası + 2 Copa América", "alt_bilgi": "2016 · 2019, 2025 | 2022 · 2021, 2024", "ses": "Milli formayla ikisi de büyük turnuvalarda kupa kaldırdı."},
+    {"rozet": "BALLON", "baslik": "BALLON D'OR", "satir1": "Ronaldo: 5 Ballon d'Or", "satir2": "Messi: 8 Ballon d'Or", "alt_bilgi": "2026 TÖRENİ SONRASI GÜNCEL", "ses": "Altın Top'ta Ronaldo beş, Messi sekiz kez kazandı."},
+    {"rozet": "LİG", "baslik": "KARİYER ROTASI", "satir1": "Messi: 3 ülke, 3'ünde lig şampiyonu", "satir2": "Ronaldo: 5 ülke, 4'ünde lig şampiyonu", "alt_bilgi": "İKİ FARKLI YOL", "ses": "Messi İspanya, Fransa ve ABD'de; Ronaldo Portekiz'den Suudi Arabistan'a beş ülkede oynadı."}
+  ],
+  "cta": {"soru": "Messi mi, Ronaldo mu? Tek kelime yaz", "buton": "Yorumlara yaz", "alt": "Karar senin", "ses": "Karar senin. Messi mi, Ronaldo mu? Yorumlara tek kelime yaz."}
+}

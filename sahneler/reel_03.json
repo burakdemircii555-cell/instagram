@@ -1,0 +1,57 @@
+{
+  "marka": "UZATMA DAKİKASI",
+  "hook": {
+    "ust": "3 İPUCU, 1 EFSANE",
+    "vurgu": "KİM?",
+    "alt": "3 ipucunda bilemezsen futbolsever değilsin.",
+    "ses": "Üç ipucu, tek efsane. Bakalım kaçıncısında bileceksin."
+  },
+  "sahneler": [
+    {
+      "rozet": "İPUCU 1",
+      "baslik": "TEK KULÜP",
+      "satir1": "Profesyonel kariyeri boyunca",
+      "satir2": "25 sezon TEK bir kulüpte oynadı.",
+      "alt_bilgi": "1985 - 2009",
+      "ses": "İlk ipucu: yirmi beş sezon boyunca hiç kulüp değiştirmedi."
+    },
+    {
+      "rozet": "İPUCU 2",
+      "baslik": "BABA-OĞUL KAPTAN",
+      "satir1": "Babası 1963'te Avrupa Kupası'nı kaldırdı.",
+      "satir2": "40 yıl sonra, aynı kulüpte, sıra ondaydı.",
+      "alt_bilgi": "İKİSİ DE KAPTAN · 1963 / 2003",
+      "ses": "Babası Avrupa Kupası'nı kaptan olarak kaldırdı. Kırk yıl sonra, aynı kulüpte, o da."
+    },
+    {
+      "rozet": "İPUCU 3",
+      "baslik": "EMEKLİ FORMA",
+      "satir1": "Kulübü 3 numaralı formasını emekliye ayırdı.",
+      "satir2": "Oğulları A takımda oynarsa giyebilir.",
+      "alt_bilgi": "3 NUMARA · 2009",
+      "ses": "Son ipucu: forması emekliye ayrıldı. Ancak oğulları A takımda oynarsa giyebilir."
+    },
+    {
+      "rozet": "?",
+      "baslik": "CEVABINI YORUMA YAZ",
+      "satir1": "Bildin mi? Hemen yorumlara yaz.",
+      "satir2": "Cevap 3 saniye sonra...",
+      "alt_bilgi": "3 · 2 · 1",
+      "ses": "Cevabını yorumlara yaz. Üç, iki, bir..."
+    },
+    {
+      "rozet": "CEVAP",
+      "baslik": "PAOLO MALDİNİ",
+      "satir1": "AC Milan'ın efsane kaptanı, tek kulüp adamı.",
+      "satir2": "5 kez Avrupa Kupası / Şampiyonlar Ligi!",
+      "alt_bilgi": "1989 · 1990 · 1994 · 2003 · 2007",
+      "ses": "Cevap: Paolo Maldini! Milan'la tam beş kez Avrupa'nın zirvesine çıktı."
+    }
+  ],
+  "cta": {
+    "soru": "Kaçıncı ipucunda bildin?",
+    "buton": "Yorumlara yaz",
+    "alt": "Daha fazlası için takip et",
+    "ses": "Sen kaçıncı ipucunda bildin? Yorumlara yaz, takipte kal."
+  }
+}

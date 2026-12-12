@@ -9,6 +9,7 @@ Ana Claude oturumu **koordinatördür**; işi .claude/agents/ altındaki ajanlar
 | fikir-ajani | Haftalık 4 fikir + hook | fikirler/hafta-YYYY-WW.md |
 | senarist | Fikir → sahne JSON + kaynaklar | sahneler/reel_XX.json, _kaynaklar.md |
 | dogrulayici | Bağımsız bilgi kontrolü, ONAY/RED | kaynaklar dosyasına "Doğrulama" |
+| seslendirmen | "ses" metinleri → Piper seslendirme, süreleri sese göre ayarlar | sahneler/reel_XX_ses.wav, JSON süreleri |
 | video-uretici | MP4 + kapak, görsel kontrol | videolar/reel_XX.mp4, _kapak.png |
 | yayin-editoru | Açıklama, hashtag, saat | yayin/reel_XX.md |
 | analist | İstatistik → öneri raporu | analiz/hafta-YYYY-WW.md |
@@ -16,13 +17,15 @@ Ana Claude oturumu **koordinatördür**; işi .claude/agents/ altındaki ajanlar
 ## "Bu haftanın videolarını hazırla" akışı
 1. fikir-ajani → 4 fikri kullanıcıya göster, onay al (değişiklik isterse düzelt).
 2. Her onaylı fikir için (fikirler birbirinden bağımsız; paralel çalıştırılabilir):
-   senarist → dogrulayici (RED ise senariste geri gönder, en fazla 2 tur) → video-uretici → yayin-editoru.
+   senarist → dogrulayici (RED ise senariste geri gönder, en fazla 2 tur) → seslendirmen → video-uretici → yayin-editoru.
 3. Kullanıcıya videoları, kapakları ve yayın paketlerini dosya olarak gönder.
 
 ## "İstatistikleri getirdim" akışı
 analist → raporu özetle → bir sonraki fikir-ajani çalışmasında rapor kullanılır.
 
 ## Kurallar
-- Maç klibi / basın fotoğrafı yok (telif). Videolar sessiz; ses Instagram'da eklenir.
+- Maç klibi / basın fotoğrafı yok (telif). Videolarda seslendirme var; müzik Instagram'da düşük seste eklenir.
+- Seslendirme: Piper, tr_TR-dfki-medium. Model git'te değil; yoksa: araclar/seslendir.py hata mesajındaki komutla indir (huggingface.co ağ izni gerekir).
+- Canlı ofis: https://claude.ai/artifact/KN6TiQ48TsGnzePgWq7fDm — koordinatör her adımda ofis/durum belgesini db_write ile günceller (aktif: koord|fikir|senarist|dogru|ses|video|yayin|analist).
 - Doğrulanmamış bilgi yayına girmez.
 - Video numaraları sıralı: videolar/ içindeki en büyük numara + 1.

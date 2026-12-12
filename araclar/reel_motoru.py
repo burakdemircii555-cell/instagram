@@ -20,7 +20,14 @@ HOOK = (SPEC["hook"]["ust"], SPEC["hook"]["vurgu"], SPEC["hook"]["alt"])
 ITEMS = [(s["rozet"], s["baslik"], s["satir1"], s["satir2"], s.get("alt_bilgi", "")) for s in SPEC["sahneler"]]
 CTA = (SPEC["cta"]["soru"], SPEC["cta"]["buton"], SPEC["cta"]["alt"])
 T_HOOK, T_ITEM, T_CTA = SPEC.get("sure_hook", 3.0), SPEC.get("sure_sahne", 5.0), SPEC.get("sure_cta", 3.5)
-TOTAL = T_HOOK + T_ITEM * len(ITEMS) + T_CTA
+# Sahne bazında süre: sahnede "sure" varsa o, yoksa sure_sahne (seslendir.py doldurur)
+DURS = [float(sc.get("sure", T_ITEM)) for sc in SPEC["sahneler"]]
+STARTS = [T_HOOK + sum(DURS[:k]) for k in range(len(DURS))]
+T_BODY = sum(DURS)
+TOTAL = T_HOOK + T_BODY + T_CTA
+# Seslendirme dosyası (JSON'un bulunduğu klasöre göre göreli yol)
+SES = SPEC.get("ses_dosyasi")
+if SES: SES = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), SES)
 
 # --- Arka plan (bir kez çizilir) ---
 def make_bg():
@@ -86,11 +93,11 @@ def frame(t):
         f2 = font("Inter-ExtraBold.otf", int(150 * (0.6 + 0.4 * s)))
         text_c(L, y + 10, HOOK[1], f2, ACC, s)
         text_c(L, 1180, HOOK[2], font("Inter-SemiBold.otf", 54), WHITE, ease((t - 0.8) / 0.5), maxw=820)
-    elif t < T_HOOK + T_ITEM * len(ITEMS):
-        i = int((t - T_HOOK) // T_ITEM)
-        lt = (t - T_HOOK) - i * T_ITEM
+    elif t < T_HOOK + T_BODY:
+        i = max(k for k in range(len(STARTS)) if STARTS[k] <= t)
+        lt = t - STARTS[i]
         num, title, l1, l2, yr = ITEMS[i]
-        out = 1 - ease((lt - (T_ITEM - 0.3)) / 0.3)  # çıkış
+        out = 1 - ease((lt - (DURS[i] - 0.3)) / 0.3)  # çıkış
         d = ImageDraw.Draw(L)
         s = ease(lt / 0.35)
         k = 0.5 + 0.5 * s
@@ -108,7 +115,7 @@ def frame(t):
         y = text_c(L, y + 10, l2, font("Inter-Bold.otf", 58), ACC, a3, dy=int(30*(1-a3)), maxw=880)
         text_c(L, max(y + 70, 1380), yr, font("Inter-Medium.otf", 42), GREY, a2)
     else:
-        lt = t - (T_HOOK + T_ITEM * len(ITEMS))
+        lt = t - (T_HOOK + T_BODY)
         a = ease(lt / 0.4)
         y = text_c(L, 720, CTA[0], font("Inter-ExtraBold.otf", 84), WHITE, a, dy=int(40*(1-a)), maxw=900)
         b = ease((lt - 0.4) / 0.4)
@@ -127,7 +134,7 @@ if __name__ == "__main__":
     n = int(TOTAL * FPS)
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
         "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-        "-f", "lavfi", "-t", str(TOTAL), "-i", "anullsrc=r=44100:cl=stereo",
+        *(["-i", SES] if SES else ["-f", "lavfi", "-t", str(TOTAL), "-i", "anullsrc=r=44100:cl=stereo"]),
         "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", "-preset", "medium",
         "-c:a", "aac", "-shortest", "-movflags", "+faststart", OUT], stdin=subprocess.PIPE)
     for k in range(n):

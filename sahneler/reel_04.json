@@ -1,0 +1,13 @@
+{
+  "marka": "UZATMA DAKİKASI",
+  "hook": {"ust": "17 MAYIS 2000", "vurgu": "KOPENHAG", "alt": "Tarihin değiştiği gece", "ses": "On yedi Mayıs iki bin. Kopenhag. Ve o unutulmaz penaltılar."},
+  "sahneler": [
+    {"rozet": "0'", "baslik": "PARKEN, KOPENHAG", "satir1": "UEFA Kupası finali: Galatasaray-Arsenal.", "satir2": "Hiçbir Türk takımı UEFA kupası almamıştı.", "alt_bilgi": "UEFA KUPASI FİNALİ", "ses": "UEFA Kupası finali. O güne kadar Türkiye'ye hiç UEFA kupası gelmemişti."},
+    {"rozet": "90'", "baslik": "GOL YOK", "satir1": "90 dakika bitti, skor 0-0.", "satir2": "Maç altın gollü uzatmaya gitti.", "alt_bilgi": "ALTIN GOL KURALI", "ses": "Doksan dakika geçti, gol yok. İlk gol atan kupayı alacak."},
+    {"rozet": "UZT", "baslik": "HAGİ'YE KIRMIZI KART", "satir1": "Uzatmada kaptan Gheorghe Hagi oyundan atıldı.", "satir2": "Galatasaray 10 kişi kaldı.", "alt_bilgi": "UZATMALAR", "ses": "Uzatmada kaptan Hagi kırmızı kart görüyor. Galatasaray on kişi kalıyor."},
+    {"rozet": "120'", "baslik": "TAFFAREL GEÇİT VERMEDİ", "satir1": "Kalede 1994 Dünya Kupası şampiyonu Taffarel.", "satir2": "120 dakika sonunda yine 0-0.", "alt_bilgi": "MAÇIN ADAMI: TAFFAREL", "ses": "Kalede dünya şampiyonu Taffarel var. Yüz yirmi dakika, yine gol yok."},
+    {"rozet": "PEN", "baslik": "PENALTILAR", "satir1": "Arsenal'den Suker direğe, Vieira üst direğe.", "satir2": "Galatasaray 4 penaltının 4'ünü attı.", "alt_bilgi": "SERİ: 4-1", "ses": "Arsenal'in iki penaltısı direkten dönüyor. Galatasaray dördünü de atıyor."},
+    {"rozet": "4-1", "baslik": "İLK UEFA KUPASI", "satir1": "Son penaltıda topun başında Popescu.", "satir2": "Türk futbolu ilk UEFA kupasını kazandı!", "alt_bilgi": "17 MAYIS 2000 · KOPENHAG", "ses": "Son penaltı Popescu'dan, gol! Türk futbolunun ilk UEFA kupası."}
+  ],
+  "cta": {"soru": "O gece neredeydin?", "buton": "Yorumlara yaz", "alt": "Daha fazlası için takip et", "ses": "Peki sen o gece neredeydin? Yorumlara yaz."}
+}

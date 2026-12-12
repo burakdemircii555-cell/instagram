@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ajan ofisi</title>
-<meta name="claude:search" content="Animated illustrated office where six AI agents and a coordinator produce Instagram football Reels. A yellow work folder travels desk to desk as ideas, scripts, fact checks, video renders and captions are made, with speech bubbles, a week board and an activity log. Like a cosy pixel-free office sim or a team workflow animation.">
+<meta name="claude:search" content="Animated illustrated office where seven AI agents and a coordinator produce Instagram football Reels. A yellow work folder travels desk to desk as ideas, scripts, fact checks, video renders and captions are made, with speech bubbles, a week board and an activity log. Like a cosy pixel-free office sim or a team workflow animation.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -36,11 +36,11 @@ h2{font-size:20px;margin:0 0 10px;font-weight:700}
 .card{background:var(--panel);border-radius:14px;padding:12px 14px;margin-bottom:10px}
 .card .t{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-weight:500}
 .card .t span{color:var(--mut);font-weight:400;font-size:14px}
-.bar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin-top:8px}
+.bar{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin-top:8px}
 .bar i{height:8px;border-radius:4px;background:var(--line)}
 .bar i.d{background:var(--acc)}
 .bar i.n{background:#fff8ec;animation:pulse .8s infinite alternate}
-.lbl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;font-size:13px;color:var(--mut);margin-top:4px}
+.lbl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;font-size:13px;color:var(--mut);margin-top:4px}
 ol{list-style:none;margin:0;padding:0}
 li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
 li time{color:var(--mut);font-size:14px}
@@ -94,9 +94,10 @@ li b{color:var(--acc);font-weight:500}
 <script>
 {
 const A={
-  fikir:{n:'Fikir ajanı',x:330,y:380,s:.85,skin:'#f1c7a0',hair:'#2b1d14',hs:'short',shirt:'#e4572e',prop:'notes'},
-  senarist:{n:'Senarist',x:600,y:380,s:.85,skin:'#c68a5e',hair:'#1a1310',hs:'bun',shirt:'#3a7bd5',prop:'paper'},
-  dogru:{n:'Doğrulayıcı',x:870,y:380,s:.85,skin:'#e8b48c',hair:'#8a4b22',hs:'long',shirt:'#6a4c93',prop:'lens'},
+  fikir:{n:'Fikir ajanı',x:250,y:380,s:.85,skin:'#f1c7a0',hair:'#2b1d14',hs:'short',shirt:'#e4572e',prop:'notes'},
+  senarist:{n:'Senarist',x:480,y:380,s:.85,skin:'#c68a5e',hair:'#1a1310',hs:'bun',shirt:'#3a7bd5',prop:'paper'},
+  dogru:{n:'Doğrulayıcı',x:710,y:380,s:.85,skin:'#e8b48c',hair:'#8a4b22',hs:'long',shirt:'#6a4c93',prop:'lens'},
+  ses:{n:'Seslendirmen',x:940,y:380,s:.85,skin:'#b9774f',hair:'#5a3a22',hs:'bun',shirt:'#1d7a8c',prop:'mic'},
   video:{n:'Video üretici',x:220,y:580,s:1,skin:'#8d5a3b',hair:'#111',hs:'curly',shirt:'#2a9d8f',prop:'clap'},
   yayin:{n:'Yayın editörü',x:500,y:580,s:1,skin:'#f3d2b3',hair:'#d9a441',hs:'cap',shirt:'#ef476f',prop:'phone'},
   analist:{n:'Analist',x:780,y:580,s:1,skin:'#d9a07a',hair:'#3b3b3b',hs:'short',shirt:'#f4a261',prop:'chart'},
@@ -108,7 +109,7 @@ const reels=[
   {n:'04',t:'Pelé mi, Maradona mı?',day:'Paz 18:00',st:-1},
   {n:'05',t:'Futbolda değişen 5 kural',day:'Pzt 20:00',st:-1}
 ];
-const stages=['Senaryo','Kontrol','Video','Metin','Hazır'];
+const stages=['Senaryo','Kontrol','Ses','Video','Metin','Hazır'];
 
 const hair={
   short:c=>`<path fill="${c}" d="M-29,-106 Q-31,-141 0,-139 Q31,-141 29,-106 Q22,-124 2,-123 Q-16,-124 -29,-106Z"/>`,
@@ -132,6 +133,7 @@ const props={
   lens:`<circle cx="66" cy="-22" r="12" fill="#bde0fe" stroke="#3d405b" stroke-width="5"/><path d="M74,-13 L88,0" stroke="#3d405b" stroke-width="7" stroke-linecap="round"/>`,
   clap:`<rect x="50" y="-26" width="40" height="26" fill="#222"/><path d="M50,-26 L90,-26 L88,-38 L48,-38Z" fill="#fff"/><path d="M56,-38 L62,-26 M68,-38 L74,-26 M80,-38 L86,-26" stroke="#222" stroke-width="5"/>`,
   phone:`<rect x="60" y="-46" width="24" height="44" rx="5" fill="#222"/><rect x="63" y="-42" width="18" height="34" rx="2" fill="#ff8a3d"/>`,
+  mic:`<rect x="64" y="-8" width="14" height="8" fill="#333"/><rect x="69" y="-34" width="4" height="28" fill="#555"/><rect x="62" y="-56" width="18" height="28" rx="9" fill="#2b2f36"/><rect x="64" y="-52" width="14" height="10" rx="5" fill="#8d99ae"/>`,
   chart:`<rect x="50" y="-14" width="9" height="14" fill="#2a9d8f"/><rect x="62" y="-28" width="9" height="28" fill="#e9c46a"/><rect x="74" y="-40" width="9" height="40" fill="#e76f51"/>`
 };
 function seated(k){
@@ -198,7 +200,7 @@ ${floods}
 ${reels.map((r,i)=>`<text x="1006" y="${124+i*36}" font-family="Rubik,sans-serif" font-size="15" fill="#5a4a3a">#${r.n}</text><rect x="1040" y="${113+i*36}" width="114" height="12" rx="6" fill="#e6dccd"/><rect id="wb${i}" x="1040" y="${113+i*36}" width="0" height="12" rx="6" fill="#ff8a3d"/>`).join('')}
 <path d="M28,700 L44,610 L96,610 L112,700Z" fill="#b4502b"/>
 <path d="M70,610 Q30,540 40,470 Q66,530 70,610Z M70,610 Q100,520 136,500 Q112,570 70,610Z M70,610 Q60,520 82,440 Q96,540 70,610Z" fill="#3e8e4f"/>
-${['fikir','senarist','dogru'].map(seated).join('')}
+${['fikir','senarist','dogru','ses'].map(seated).join('')}
 ${['video','yayin','analist'].map(seated).join('')}
 ${standing()}
 <g id="f"><rect x="-17" y="-13" width="34" height="24" rx="3" fill="#f2c14e"/><path d="M-17,-13 L-4,-13 L-1,-18 L-17,-18Z" fill="#e0a930"/><rect x="-13" y="-10" width="26" height="4" fill="#fff"/></g>`;
@@ -259,9 +261,9 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 function drawReels(cur){
   reelsEl.innerHTML=reels.length?'':'<div class="card">Henüz video yok. Fikirler onaylanınca burada görünür.</div>';
   reelsEl.innerHTML+=reels.map((r,i)=>`<div class="card"><div class="t">#${esc(r.n)} ${esc(r.t)}<span>Yayın: ${esc(r.day)}</span></div>
-    <div class="bar">${stages.map((_,j)=>`<i class="${j<r.st?'d':j===r.st&&cur===i?'n':j===r.st&&r.st===4?'d':''}"></i>`).join('')}</div>
+    <div class="bar">${stages.map((_,j)=>`<i class="${j<r.st?'d':j===r.st&&cur===i?'n':j===r.st&&r.st===5?'d':''}"></i>`).join('')}</div>
     <div class="lbl">${stages.map(s=>`<span>${s}</span>`).join('')}</div></div>`).join('');
-  [0,1,2,3].forEach(i=>{const r=reels[i],w=document.getElementById('wb'+i);if(w)w.setAttribute('width',r?Math.max(0,(r.st+1)/5*114):0)});
+  [0,1,2,3].forEach(i=>{const r=reels[i],w=document.getElementById('wb'+i);if(w)w.setAttribute('width',r?Math.max(0,(r.st+1)/6*114):0)});
 }
 function script(){
   const S=[{a:'koord',t:'Pazartesi. Bu haftanın 4 videosunu başlatıyorum.'},
@@ -274,9 +276,10 @@ function script(){
       S.push({a:'senarist',r:i,st:0,t:'Tarihi düzeltiyorum, ikinci kaynağı ekliyorum.'});
       S.push({a:'dogru',r:i,st:1,t:'Düzeltme doğru. ONAY.'});
     }else S.push({a:'dogru',r:i,st:1,t:'Her iddiayı ayrı kaynaktan kontrol ediyorum. ONAY.'});
-    S.push({a:'video',r:i,st:2,t:`reel_${r.n}.mp4 üretiliyor, kareleri kontrol ediyorum.`});
-    S.push({a:'yayin',r:i,st:3,t:`Açıklama, hashtag'ler ve yayın saati: ${r.day}.`});
-    S.push({a:'koord',r:i,st:4,t:`#${r.n} hazır, teslim klasörüne kondu.`});
+    S.push({a:'ses',r:i,st:2,t:'Seslendirme metnini okuyorum, sahne sürelerini sese göre ayarlıyorum.'});
+    S.push({a:'video',r:i,st:3,t:`reel_${r.n}.mp4 üretiliyor, kareleri kontrol ediyorum.`});
+    S.push({a:'yayin',r:i,st:4,t:`Açıklama, hashtag'ler ve yayın saati: ${r.day}.`});
+    S.push({a:'koord',r:i,st:5,t:`#${r.n} hazır, teslim klasörüne kondu.`});
   });
   S.push({a:'koord',t:'4 video, kapaklar ve yayın metinleri sana gönderildi.'});
   S.push({a:'analist',t:'Pazar: istatistiklerini getir, haftalık raporu yazıp gelecek haftaya yön vereyim.',sun:true});
@@ -313,7 +316,7 @@ function goLive(d){
     document.querySelectorAll('.p.on').forEach(e=>e.classList.remove('on'));bub.style.opacity=0;}
   const tok=run;
   reels.length=0;(Array.isArray(d.reels)?d.reels:[]).slice(0,4).forEach(r=>reels.push({n:r.n,t:r.t,day:r.day||'-',st:Number(r.st)}));
-  const cur=reels.findIndex(r=>r.st>=0&&r.st<4);
+  const cur=reels.findIndex(r=>r.st>=0&&r.st<5);
   drawReels(cur);
   log.innerHTML='';
   (Array.isArray(d.log)?d.log:[]).slice(-8).reverse().forEach(e=>{
