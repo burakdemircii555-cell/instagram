@@ -28,12 +28,17 @@ Penaltılar → Arsenal'den Suker direğe, Vieira üst direğe; Galatasaray 4 pe
 
 O gece neredeydin? 👇 Yorumlara yaz!
 
+Görseller: Pollinations (AI)
+
 #futbol #football #futbolhaberleri #uefakupası #galatasaray #arsenal #taffarel #kopenhag #türkfutbolu #unutulmazgeceler #futboltarihi
 ```
 
 Hashtag dağılımı (11): geniş 3 (#futbol #football #futbolhaberleri) · konuya özel 5 (#uefakupası #galatasaray #arsenal #taffarel #kopenhag) · Türkçe niş 3 (#türkfutbolu #unutulmazgeceler #futboltarihi)
 
 ---
+
+## Yapay zekâ etiketi
+Görseller yapay zekâ ile üretildi. Paylaşırken **Gelişmiş ayarlar → "Yapay zekâ etiketi ekle"** seçeneğini aç.
 
 ## Ses önerisi
 Instagram müzik kütüphanesinde aranacak: **"emotional cinematic"**, **"nostalgic piano"**, **"epic emotional"**. Sakin başlayıp penaltı anında yükselen, duygusal ve sinematik bir enstrümantal seç.

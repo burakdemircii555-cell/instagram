@@ -26,12 +26,17 @@ Kariyer rotası → Messi: 3 ülke, 3'ünde lig şampiyonu · Ronaldo: 5 ülke, 
 
 Karar senin: Messi mi, Ronaldo mu? 👇 Yorumlara tek kelime yaz!
 
+Görseller: Pollinations (AI)
+
 #futbol #football #futbolhaberleri #messi #ronaldo #cristianoronaldo #ballondor #şampiyonlarligi #messimironaldomu #sence #futbolsever
 ```
 
 Hashtag dağılımı (11): geniş 3 (#futbol #football #futbolhaberleri) · konuya özel 5 (#messi #ronaldo #cristianoronaldo #ballondor #şampiyonlarligi) · Türkçe niş 3 (#messimironaldomu #sence #futbolsever)
 
 ---
+
+## Yapay zekâ etiketi
+Görseller yapay zekâ ile üretildi. Paylaşırken **Gelişmiş ayarlar → "Yapay zekâ etiketi ekle"** seçeneğini aç.
 
 ## Ses önerisi
 Instagram müzik kütüphanesinde aranacak: **"versus"**, **"battle"**, **"hype beat"**, **"showdown"**. Karşılaştırma havası veren, ritmik ve gerilimli bir enstrümantal seç.

@@ -25,6 +25,8 @@ Gerekçe: Strateji takvimindeki Çarşamba slotu normalde 20:00, ancak o akşam 
 
 Kaçıncı ipucunda bildin? 👇 Cevabını yorumlara yaz, sonra videonun sonunu izle!
 
+Görseller: Pollinations (AI)
+
 #futbol #football #futbolhaberleri #bufutbolcukim #futbolquiz #efsanekaptan #tekkulüp #avrupakupası #tahminoyunu #futbolsever
 ```
 
@@ -33,6 +35,9 @@ Hashtag dağılımı (10): geniş 3 (#futbol #football #futbolhaberleri) · konu
 Kasıtlı olarak oyuncu, kulüp, ülke veya lig adı içeren hashtag kullanılmadı (cevabı ele verir).
 
 ---
+
+## Yapay zekâ etiketi
+Görseller yapay zekâ ile üretildi. Paylaşırken **Gelişmiş ayarlar → "Yapay zekâ etiketi ekle"** seçeneğini aç.
 
 ## Ses önerisi
 Instagram müzik kütüphanesinde aranacak: **"quiz"**, **"ticking clock"**, **"suspense"**, **"thinking music"**. Tik-tak ritimli, merak uyandıran, cevap anına doğru yükselen bir enstrümantal seç.

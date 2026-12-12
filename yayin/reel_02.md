@@ -25,12 +25,17 @@ Bir maç 149-0 bitti ve gollerin hepsi kendi kalesineydi 🤯
 
 Hangisini ilk kez duydun? 👇 Yorumlara yaz!
 
+Görseller: Pollinations (AI)
+
 #futbol #football #futbolhaberleri #rogerioceni #realmadrid #maracanazo #dünyakupası #guinnessrekoru #futbolgerçekleri #inanmasızor #futbolsever
 ```
 
 Hashtag dağılımı (11): geniş 3 (#futbol #football #futbolhaberleri) · konuya özel 5 (#rogerioceni #realmadrid #maracanazo #dünyakupası #guinnessrekoru) · Türkçe niş 3 (#futbolgerçekleri #inanmasızor #futbolsever)
 
 ---
+
+## Yapay zekâ etiketi
+Görseller yapay zekâ ile üretildi. Paylaşırken **Gelişmiş ayarlar → "Yapay zekâ etiketi ekle"** seçeneğini aç.
 
 ## Ses önerisi
 Instagram müzik kütüphanesinde aranacak: **"epic countdown"**, **"suspense build up"**, **"dramatic trailer"**. Geri sayım temposuna uyan, yükselen gerilimli bir enstrümantal seç (sözlü şarkı seçme, seslendirmeyle çakışır).
