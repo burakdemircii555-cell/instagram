@@ -14,7 +14,7 @@
       "satir2": "25 sezon TEK bir kulüpte oynadı.",
       "alt_bilgi": "1985 - 2009",
       "ses": "İlk ipucu: yirmi beş sezon boyunca hiç kulüp değiştirmedi.",
-      "sure": 4.53
+      "sure": 4.52
     },
     {
       "rozet": "İPUCU 2",
@@ -23,7 +23,7 @@
       "satir2": "40 yıl sonra, aynı kulüpte, sıra ondaydı.",
       "alt_bilgi": "İKİSİ DE KAPTAN · 1963 / 2003",
       "ses": "Babası Avrupa Kupası'nı kaptan olarak kaldırdı. Kırk yıl sonra, aynı kulüpte, o da.",
-      "sure": 6.04
+      "sure": 6.13
     },
     {
       "rozet": "İPUCU 3",
@@ -32,7 +32,7 @@
       "satir2": "Oğulları A takımda oynarsa giyebilir.",
       "alt_bilgi": "3 NUMARA · 2009",
       "ses": "Son ipucu: forması emekliye ayrıldı. Ancak oğulları A takımda oynarsa giyebilir.",
-      "sure": 6.39
+      "sure": 6.4
     },
     {
       "rozet": "?",
@@ -40,7 +40,7 @@
       "satir1": "Bildin mi? Hemen yorumlara yaz.",
       "satir2": "Cevap 3 saniye sonra...",
       "alt_bilgi": "3 · 2 · 1",
-      "ses": "Cevabını yorumlara yaz. Üç, iki, bir...",
+      "ses": "Cevabın ne?",
       "sure": 4.0
     },
     {
@@ -50,7 +50,7 @@
       "satir2": "5 kez Avrupa Kupası / Şampiyonlar Ligi!",
       "alt_bilgi": "1989 · 1990 · 1994 · 2003 · 2007",
       "ses": "Cevap: Paolo Maldini! Milan'la tam beş kez Avrupa'nın zirvesine çıktı.",
-      "sure": 5.46
+      "sure": 5.59
     }
   ],
   "cta": {
@@ -59,7 +59,7 @@
     "alt": "Daha fazlası için takip et",
     "ses": "Sen kaçıncı ipucunda bildin? Yorumlara yaz, takipte kal."
   },
-  "sure_hook": 4.64,
-  "sure_cta": 4.92,
+  "sure_hook": 4.63,
+  "sure_cta": 4.94,
   "ses_dosyasi": "reel_03_ses.wav"
 }
