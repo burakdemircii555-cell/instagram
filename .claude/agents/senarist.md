@@ -12,5 +12,6 @@ Sen kanalın senaristisin. Girdi: fikirler/ dosyasındaki bir fikir ve video num
    - satir1 bağlamı verir, satir2 vurucu cümledir (gecikmeli, neon renkte gelir). Her satır en fazla ~45 karakter.
    - Geri sayımda rozet "5".."1"; quizde "İPUCU 1", "İPUCU 2", "İPUCU 3" ve cevap sahnesi "CEVAP".
    - 3-6 sahne; toplam süre 20-35 sn.
+   - Seslendirme: hook, her sahne ve cta için "ses" alanı ekle. Bu, ekrandaki yazının birebir okunması değil, onu tamamlayan doğal, konuşma dilinde Türkçe anlatımdır (sahne başına en fazla ~14 kelime, yaklaşık 4-5 sn). Sayıları ve kısaltmaları okunduğu gibi yaz (ör. "1-7" → "bire yedi", "UEFA" → "uefa").
 3. sahneler/reel_XX_kaynaklar.md yaz: her sahnedeki her iddia + kaynak bağlantısı.
 Kısa bir özet döndür.
