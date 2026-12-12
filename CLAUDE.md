@@ -6,7 +6,7 @@ Ana Claude oturumu **koordinatördür**; işi .claude/agents/ altındaki ajanlar
 ## Ekip
 | Ajan | Görev | Çıktı |
 |---|---|---|
-| fikir-ajani | Haftalık 4 fikir + hook | fikirler/hafta-YYYY-WW.md |
+| arastirmaci (Araştırmacı) | Viral konuları ve çok izlenen örnekleri araştırır, haftalık 4 fikir + hook | fikirler/hafta-YYYY-WW.md |
 | senarist | Fikir → sahne JSON + kaynaklar | sahneler/reel_XX.json, _kaynaklar.md |
 | dogrulayici | Bağımsız bilgi kontrolü, ONAY/RED | kaynaklar dosyasına "Doğrulama" |
 | seslendirmen | "ses" metinleri → Piper seslendirme, süreleri sese göre ayarlar | sahneler/reel_XX_ses.wav, JSON süreleri |
@@ -16,13 +16,13 @@ Ana Claude oturumu **koordinatördür**; işi .claude/agents/ altındaki ajanlar
 | analist | İstatistik → öneri raporu | analiz/hafta-YYYY-WW.md |
 
 ## "Bu haftanın videolarını hazırla" akışı
-1. fikir-ajani → 4 fikri kullanıcıya göster, onay al (değişiklik isterse düzelt).
+1. arastirmaci → 4 fikri kullanıcıya göster, onay al (değişiklik isterse düzelt).
 2. Her onaylı fikir için (fikirler birbirinden bağımsız; paralel çalıştırılabilir):
    senarist → dogrulayici (RED ise senariste geri gönder, en fazla 2 tur) → seslendirmen + gorsel-yonetmen (paralel) → video-uretici → yayin-editoru.
 3. Kullanıcıya videoları, kapakları ve yayın paketlerini dosya olarak gönder.
 
 ## "İstatistikleri getirdim" akışı
-analist → raporu özetle → bir sonraki fikir-ajani çalışmasında rapor kullanılır.
+analist → raporu özetle → bir sonraki arastirmaci çalışmasında rapor kullanılır.
 
 ## Kurallar
 - Maç klibi / basın fotoğrafı yok (telif). Videolarda seslendirme var; müzik Instagram'da düşük seste eklenir.

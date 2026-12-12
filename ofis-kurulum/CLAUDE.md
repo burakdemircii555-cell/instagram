@@ -9,7 +9,7 @@ Bu ofis Türkçe, yüzsüz bir futbol Instagram Reels kanalını üretir. Proje 
 3. En fazla 3 atama. İş ofisin kapsamında değilse ya da karar kullanıcınınsa atama yapmaz, nedenini tek cümleyle söyler.
 
 ## Üretim sırası (aynı video için asla atlanmaz)
-fikir-ajani → (kullanıcı onayı) → senarist → dogrulayici → video-uretici → yayin-editoru
+arastirmaci → (kullanıcı onayı) → senarist → dogrulayici → video-uretici → yayin-editoru
 
 - Fikirler kullanıcı onaylamadan senariste gitmez. "Fikirler onaylandı" demeden senaryo ataması yapma.
 - Doğrulayıcı ONAY vermeden video-uretici atanmaz. RED gelirse aynı videoyu senariste düzeltme için geri ata.

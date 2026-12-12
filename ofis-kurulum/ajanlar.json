@@ -59,14 +59,14 @@
       "hazir_gorevler": []
     },
     {
-      "id": "fikir-ajani",
-      "ad": "Fikir Ajanı",
+      "id": "arastirmaci",
+      "ad": "Araştırmacı",
       "oda": "arastirma",
       "cwd": "~/instagram-futbol",
       "model": "sonnet",
       "ne_zaman": "istek",
       "ne_zaman_metin": "Haftada bir",
-      "aciklama": "Haftalık 4 Reels fikri ve hook üretir.",
+      "aciklama": "Viral ve viral olacak konuları, çok izlenen örnek videoları araştırır; haftalık 4 fikir + hook üretir.",
       "izinli_araclar": [
         "Read",
         "Glob",
@@ -78,7 +78,7 @@
       "hazir_gorevler": [
         {
           "etiket": "Bu haftanın fikirleri",
-          "prompt": "Önce .claude/agents/fikir-ajani.md dosyasını oku ve oradaki talimatlara harfiyen uy. Bu hafta için 4 fikri fikirler/ klasörüne yaz. Sonunda 4 fikrin başlık ve hook'larını listele."
+          "prompt": "Önce .claude/agents/arastirmaci.md dosyasını oku ve oradaki talimatlara harfiyen uy. Bu hafta için araştırmayı ve 4 fikri fikirler/ klasörüne yaz. Sonunda 4 fikrin başlık, hook ve viral puanını listele."
         }
       ]
     },

@@ -70,7 +70,7 @@ tmux attach -t ofis
 
 ## Kullanım
 - **Kediye tıkla → hazır görev:** Her ajanın butonu sıradaki işi kendisi bulur.
-  Sıra: Fikir Ajanı → (fikirleri oku, onayla) → Senarist → Doğrulayıcı → Video Üretici → Yayın Editörü.
+  Sıra: Araştırmacı → (fikirleri oku, onayla) → Senarist → Doğrulayıcı → Video Üretici → Yayın Editörü.
 - **Alttaki kutudan Koordinatöre yaz:** Örneğin "Fikirler onaylandı, 4 senaryoyu yazın" ya da "#03 RED aldı, düzeltin".
 - **Pazar:** Instagram istatistik ekran görüntülerini `~/instagram-futbol/analiz/girdi/` klasörüne koy, Analist'e "Haftalık rapor" ver.
 - Çıktılar: videolar `videolar/`, yayın metinleri `yayin/`. Videoyu telefona at, Instagram'da sesi ekleyip paylaş.
