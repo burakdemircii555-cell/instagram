@@ -6,7 +6,9 @@
     "alt": "3 ipucunda bilemezsen futbolsever değilsin.",
     "ses": "Üç ipucu, tek efsane. Bakalım kaçıncısında bileceksin.",
     "gorsel_tarif": "single football under one dramatic spotlight on a dark stage with smoke, mysterious atmosphere, minimal composition, front angle",
-    "hareket": "yakin"
+    "hareket": "yakin",
+    "gorsel_tohum": 994,
+    "gorsel": "gorseller/reel_03/hook.jpg"
   },
   "sahneler": [
     {
@@ -18,7 +20,9 @@
       "ses": "İlk ipucu: yirmi beş sezon boyunca hiç kulüp değiştirmedi.",
       "sure": 4.52,
       "gorsel_tarif": "one pair of worn football boots hanging on a hook in an empty old dressing room, warm window light, calendar pages scattered on the floor, close-up",
-      "hareket": "sag"
+      "hareket": "sag",
+      "gorsel_tohum": 4605,
+      "gorsel": "gorseller/reel_03/s1.jpg"
     },
     {
       "rozet": "İPUCU 2",
@@ -29,7 +33,9 @@
       "ses": "Babası Avrupa Kupası'nı kaptan olarak kaldırdı. Kırk yıl sonra, aynı kulüpte, o da.",
       "sure": 6.13,
       "gorsel_tarif": "vintage black and white archival photo look, an old silver European trophy on a pedestal in an empty dim museum hall, soft side light, eye level",
-      "hareket": "yakin"
+      "hareket": "yakin",
+      "gorsel_tohum": 2487,
+      "gorsel": "gorseller/reel_03/s2.jpg"
     },
     {
       "rozet": "İPUCU 3",
@@ -40,7 +46,9 @@
       "ses": "Son ipucu: forması emekliye ayrıldı. Ancak oğulları A takımda oynarsa giyebilir.",
       "sure": 6.4,
       "gorsel_tarif": "plain white football shirt with a large number 3 on the back hanging alone inside a glass display frame on a dark wall, spotlight from above, front angle",
-      "hareket": "yakin"
+      "hareket": "yakin",
+      "gorsel_tohum": 6617,
+      "gorsel": "gorseller/reel_03/s3.jpg"
     },
     {
       "rozet": "?",
