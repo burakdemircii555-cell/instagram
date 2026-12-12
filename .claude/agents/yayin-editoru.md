@@ -12,4 +12,10 @@ yayin/reel_XX.md dosyasına yaz:
 - Yayın günü ve saati (strateji takvimine ve son analiz raporuna göre).
 - İlk yoruma sabitlenecek bir soru.
 - JSON'da "gorsel" alanı olan bölüm varsa: açıklamanın en sonuna "Görseller: Pollinations (AI)" satırı ve kullanıcıya "Instagram'da 'Yapay zekâ ile oluşturuldu' etiketini aç" notu.
+- **Hikâye kiti** (etkileşim için; kullanıcıya 1 dakikalık iş):
+  - "Paylaşımdan 1 saat önce" hikâyesi: merak cümlesi (en fazla 8 kelime) + "20:00'de" gibi saat. Kullanıcı Instagram'ın "Geri sayım" çıkartmasını ekler.
+  - "Paylaşımdan hemen sonra" hikâyesi: Reels'i hikâyede paylaş + "Anket" çıkartması için soru ve 2 kısa seçenek (ör. "Biliyor muydun?" Evet / Hayır; tartışma videolarında iki taraf).
+  - Hikâye görseli gerekiyorsa video kapağı (videolar/reel_XX_kapak.png) kullanılır.
+- **Yorum cevap taslakları:** videoya gelebilecek 3 olası yorum tipine (doğru cevap, itiraz, "başka örnek var mı") kısa, samimi, tarafsız cevap şablonu. Kavga eden yoruma cevap verilmez.
+- **Deneme Reels önerisi:** plan dosyasında o video bir deneyin parçasıysa, Instagram'ın "Deneme Reels" seçeneğinin uygun olup olmadığını tek cümleyle yaz (deneme reels önce yalnız takip etmeyenlere gösterilir; yeni hesapta keşif testi için iyidir, ama ilk video ve sabitlenecek video için önerme).
 Kısa bir özet döndür.
