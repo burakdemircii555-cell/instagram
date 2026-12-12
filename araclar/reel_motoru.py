@@ -52,6 +52,41 @@ def make_bg():
 
 BG = make_bg()
 
+# --- Görsel arka planlar (isteğe bağlı): bölümde "gorsel" varsa yavaş yakınlaşan/kayan fotoğraf ---
+from PIL import ImageEnhance
+JDIR = os.path.dirname(os.path.abspath(sys.argv[1]))
+_GOLGE = Image.new("L", (1, H))
+for _y in range(H):
+    _t = _y / H  # üst ve alt koyu, orta biraz daha açık: yazı her yerde okunur
+    _GOLGE.putpixel((0, _y), int(165 + 70 * min(1, abs(_t - 0.45) * 2.4)))
+_GOLGE = _GOLGE.resize((W, H))
+_KATMAN = Image.new("RGBA", (W, H), (6, 14, 20, 0)); _KATMAN.putalpha(_GOLGE)
+_CACHE = {}
+def _gorsel(bolum):
+    ad = bolum.get("gorsel")
+    if not ad: return None
+    if ad not in _CACHE:
+        im = Image.open(os.path.join(JDIR, ad)).convert("RGB")
+        k = max(W * 1.18 / im.width, H * 1.18 / im.height)  # kaydırma payı için %18 büyük
+        im = im.resize((int(im.width * k), int(im.height * k)), Image.LANCZOS)
+        _CACHE[ad] = ImageEnhance.Color(im).enhance(1.08)
+    return _CACHE[ad]
+HAREKETLER = ["yakin", "uzak", "sag", "sol"]
+def bg_for(bolum, p, idx):
+    im = _gorsel(bolum)
+    if im is None: return BG.copy()
+    hk = bolum.get("hareket") or HAREKETLER[idx % 4]
+    p = max(0.0, min(1.0, p))
+    z = {"yakin": 1.0 - 0.14 * p, "uzak": 0.86 + 0.14 * p}.get(hk, 0.9)  # görünen pencere oranı
+    cw = int(im.width * z)
+    ch = int(cw * H / W)
+    if ch > im.height: ch = im.height; cw = int(ch * W / H)
+    mx, my = im.width - cw, im.height - ch
+    fx = {"sag": p, "sol": 1 - p}.get(hk, 0.5)
+    x, y = int(mx * fx), int(my * 0.5)
+    fr = im.crop((x, y, x + cw, y + ch)).resize((W, H), Image.BILINEAR).convert("RGBA")
+    return Image.alpha_composite(fr, _KATMAN)
+
 def ease(t):  # easeOutCubic, 0..1
     t = max(0.0, min(1.0, t)); return 1 - (1 - t) ** 3
 
@@ -83,7 +118,13 @@ def brand_bar(layer, frac):
     d.rounded_rectangle([140, 262, 140 + int((W-280) * frac), 270], radius=4, fill=ACC + (255,))
 
 def frame(t):
-    img = BG.copy()
+    if t < T_HOOK:
+        img = bg_for(SPEC["hook"], t / T_HOOK, 0)
+    elif t < T_HOOK + T_BODY:
+        _i = max(k for k in range(len(STARTS)) if STARTS[k] <= t)
+        img = bg_for(SPEC["sahneler"][_i], (t - STARTS[_i]) / DURS[_i], _i + 1)
+    else:
+        img = bg_for(SPEC["cta"], (t - T_HOOK - T_BODY) / T_CTA, len(DURS) + 1)
     L = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     brand_bar(L, t / TOTAL)
     if t < T_HOOK:

@@ -11,4 +11,5 @@ yayin/reel_XX.md dosyasına yaz:
 - Ses önerisi (Instagram'da aranacak tarz/anahtar kelime).
 - Yayın günü ve saati (strateji takvimine ve son analiz raporuna göre).
 - İlk yoruma sabitlenecek bir soru.
+- JSON'da "gorsel" alanı olan bölüm varsa: açıklamanın en sonuna "Görseller: Pollinations (AI)" satırı ve kullanıcıya "Instagram'da 'Yapay zekâ ile oluşturuldu' etiketini aç" notu.
 Kısa bir özet döndür.
