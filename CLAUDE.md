@@ -4,6 +4,8 @@ Türkçe, yüzsüz futbol Reels kanalı. Strateji ve kurallar: KANAL_STRATEJISI.
 Ana Claude oturumu **koordinatördür**; işi .claude/agents/ altındaki ajanlara dağıtır.
 
 ## Ekip
+Araştırmacı, Görsel Yönetmen ve Video Üretici birlikte **Yaratıcı Masa**dır: videonun görünüşüne ortak karar verirler.
+
 | Ajan | Görev | Çıktı |
 |---|---|---|
 | arastirmaci (Araştırmacı) | Viral konuları ve çok izlenen örnekleri araştırır, haftalık 4 fikir + hook | fikirler/hafta-YYYY-WW.md |
@@ -18,7 +20,9 @@ Ana Claude oturumu **koordinatördür**; işi .claude/agents/ altındaki ajanlar
 ## "Bu haftanın videolarını hazırla" akışı
 1. arastirmaci → 4 fikri kullanıcıya göster, onay al (değişiklik isterse düzelt).
 2. Her onaylı fikir için (fikirler birbirinden bağımsız; paralel çalıştırılabilir):
-   senarist → dogrulayici (RED ise senariste geri gönder, en fazla 2 tur) → seslendirmen + gorsel-yonetmen (paralel) → video-uretici → yayin-editoru.
+   senarist → dogrulayici (RED ise senariste geri gönder, en fazla 2 tur) → seslendirmen ‖ **Yaratıcı Masa** → yayin-editoru.
+   Yaratıcı Masa (YARATICI_MASA.md, ortak dosya sahneler/reel_XX_masa.md): arastirmaci "görsel referans" → gorsel-yonetmen plan + üretim → video-uretici "önizleme" → (YENİLE varsa) gorsel-yonetmen "düzeltme", en fazla 1 tur → video-uretici final (seslendirme bitmiş olmalı).
+   Koordinatör masa dosyasını kullanıcıya özetler; görsel kararlar bu üçlünün işidir.
 3. Kullanıcıya videoları, kapakları ve yayın paketlerini dosya olarak gönder.
 
 ## "İstatistikleri getirdim" akışı
