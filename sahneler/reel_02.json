@@ -7,7 +7,9 @@
     "alt": "ve gollerin hepsi kendi kalesineydi",
     "ses": "Bir maç yüz kırk dokuza sıfır bitti. Üstelik gollerin hepsi kendi kalesine.",
     "gorsel_tarif": "old stadium electronic scoreboard glowing in an empty dark stadium at night, single football resting inside the goal net in foreground, low angle",
-    "hareket": "yakin"
+    "hareket": "yakin",
+    "gorsel_tohum": 8474,
+    "gorsel": "gorseller/reel_02/hook.jpg"
   },
   "sahneler": [
     {
@@ -18,8 +20,10 @@
       "alt_bilgi": "SÃO PAULO · 1997-2015",
       "ses": "Bir kaleci düşün: yüz yirmi dokuz resmi gol. Kalecilerde rekor.",
       "sure": 5.08,
-      "gorsel_tarif": "goalkeeper seen from behind wearing gloves, placing the ball for a free kick on a floodlit pitch, distant goal ahead, low angle from behind",
-      "hareket": "yakin"
+      "gorsel_tarif": "close-up of a goalkeeper's gloved hands placing a white football on the grass for a free kick, floodlit stadium blurred behind, low angle",
+      "hareket": "yakin",
+      "gorsel_tohum": 5228,
+      "gorsel": "gorseller/reel_02/s1.jpg"
     },
     {
       "rozet": "4",
@@ -29,8 +33,10 @@
       "alt_bilgi": "1956-1960 · BUGÜNKÜ ŞAMPİYONLAR LİGİ",
       "ses": "Avrupa Kupası'nın ilk beş finali... beşini de aynı takım kazandı.",
       "sure": 4.49,
-      "gorsel_tarif": "vintage black and white archival photo look, five large silver trophies lined up on a wooden table in a 1950s trophy room, soft window light, eye level",
-      "hareket": "sag"
+      "gorsel_tarif": "vintage black and white archival photo look, row of five identical large silver cup trophies with two handles standing on a long wooden table, soft window light, eye level",
+      "hareket": "sag",
+      "gorsel_tohum": 8866,
+      "gorsel": "gorseller/reel_02/s2.jpg"
     },
     {
       "rozet": "3",
@@ -41,7 +47,9 @@
       "ses": "Rekor kalabalık önünde Brezilya, beraberlik yetecekken kaybetti.",
       "sure": 4.8,
       "gorsel_tarif": "vintage black and white archival photo look, enormous packed circular football stadium in 1950 seen from the top of the stands, distant tiny players on the pitch, wide aerial angle",
-      "hareket": "uzak"
+      "hareket": "uzak",
+      "gorsel_tohum": 1072,
+      "gorsel": "gorseller/reel_02/s3.jpg"
     },
     {
       "rozet": "2",
@@ -51,8 +59,10 @@
       "alt_bilgi": "11 NİSAN 2001 · ULUSLARARASI REKOR",
       "ses": "Dünya Kupası elemesinde otuz bire sıfır. Tek bir oyuncu on üç gol attı.",
       "sure": 5.78,
-      "gorsel_tarif": "empty floodlit football goal with the net bulging full of many footballs, night, low angle from the six-yard box",
-      "hareket": "yakin"
+      "gorsel_tarif": "football goal at night under floodlights with the white net completely filled with dozens of white footballs, view from the penalty area, low angle",
+      "hareket": "yakin",
+      "gorsel_tohum": 5965,
+      "gorsel": "gorseller/reel_02/s4.jpg"
     },
     {
       "rozet": "1",
@@ -62,8 +72,10 @@
       "alt_bilgi": "31 EKİM 2002 · MADAGASKAR · GUINNESS REKORU",
       "ses": "Önceki maçtaki hakem kararını protesto eden oyuncular, topu yüz kırk dokuz kez kendi ağlarına attı.",
       "sure": 6.82,
-      "gorsel_tarif": "dusty tropical football pitch in Madagascar at golden hour, dozens of footballs piled inside one goal net, small distant players seen from behind walking away, wide angle",
-      "hareket": "sol"
+      "gorsel_tarif": "rural dirt football pitch at sunset, one wooden goal with its net overflowing with many old footballs, empty field, wide angle",
+      "hareket": "sol",
+      "gorsel_tohum": 347,
+      "gorsel": "gorseller/reel_02/s5.jpg"
     }
   ],
   "cta": {
@@ -71,8 +83,10 @@
     "buton": "Yorumlara yaz",
     "alt": "Daha fazlası için takip et",
     "ses": "Hangisini ilk kez duydun? Yorumlara yaz, daha fazlası için takip et.",
-    "gorsel_tarif": "single football on the centre spot of an empty floodlit stadium at night, minimal composition, top-down angle",
-    "hareket": "yakin"
+    "gorsel_tarif": "classic white football with black pentagons resting on the centre circle line of an empty floodlit grass pitch at night, low angle",
+    "hareket": "yakin",
+    "gorsel_tohum": 7302,
+    "gorsel": "gorseller/reel_02/cta.jpg"
   },
   "sure_hook": 5.42,
   "sure_cta": 5.2,
