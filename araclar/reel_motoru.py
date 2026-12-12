@@ -117,28 +117,27 @@ def brand_bar(layer, frac):
     d.rounded_rectangle([140, 262, W-140, 270], radius=4, fill=(255, 255, 255, 40))
     d.rounded_rectangle([140, 262, 140 + int((W-280) * frac), 270], radius=4, fill=ACC + (255,))
 
-def frame(t):
-    if t < T_HOOK:
-        img = bg_for(SPEC["hook"], t / T_HOOK, 0)
-    elif t < T_HOOK + T_BODY:
-        _i = max(k for k in range(len(STARTS)) if STARTS[k] <= t)
-        img = bg_for(SPEC["sahneler"][_i], (t - STARTS[_i]) / DURS[_i], _i + 1)
-    else:
-        img = bg_for(SPEC["cta"], (t - T_HOOK - T_BODY) / T_CTA, len(DURS) + 1)
+# --- Bölümler: (veri, başlangıç, süre). 0 = hook, 1..n = sahneler, son = cta ---
+BOLUMLER = [(SPEC["hook"], 0.0, T_HOOK)] + [(sc, STARTS[k], DURS[k]) for k, sc in enumerate(SPEC["sahneler"])] \
+    + [(SPEC["cta"], T_HOOK + T_BODY, T_CTA)]
+
+def render(j, lt):
+    """j. bölümün, bölüm içi lt anındaki karesi (arka plan + yazılar, marka çubuğu hariç)."""
+    bolum, st, du = BOLUMLER[j]
+    img = bg_for(bolum, lt / du, j)
     L = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    brand_bar(L, t / TOTAL)
-    if t < T_HOOK:
+    t = st + lt
+    if j == 0:
         p = t / 0.45
         y = text_c(L, 640, HOOK[0], font("Inter-ExtraBold.otf", 92), WHITE, ease(p), dy=int(60*(1-ease(p))))
         s = ease((t - 0.25) / 0.4)
         f2 = font("Inter-ExtraBold.otf", int(150 * (0.6 + 0.4 * s)))
         text_c(L, y + 10, HOOK[1], f2, ACC, s)
         text_c(L, 1180, HOOK[2], font("Inter-SemiBold.otf", 54), WHITE, ease((t - 0.8) / 0.5), maxw=820)
-    elif t < T_HOOK + T_BODY:
-        i = max(k for k in range(len(STARTS)) if STARTS[k] <= t)
-        lt = t - STARTS[i]
+    elif j <= len(ITEMS):
+        i = j - 1
         num, title, l1, l2, yr = ITEMS[i]
-        out = 1 - ease((lt - (DURS[i] - 0.3)) / 0.3)  # çıkış
+        out = 1.0  # çıkışı geçiş efekti yapar
         d = ImageDraw.Draw(L)
         s = ease(lt / 0.35)
         k = 0.5 + 0.5 * s
@@ -156,7 +155,6 @@ def frame(t):
         y = text_c(L, y + 10, l2, font("Inter-Bold.otf", 58), ACC, a3, dy=int(30*(1-a3)), maxw=880)
         text_c(L, max(y + 70, 1380), yr, font("Inter-Medium.otf", 42), GREY, a2)
     else:
-        lt = t - (T_HOOK + T_BODY)
         a = ease(lt / 0.4)
         y = text_c(L, 720, CTA[0], font("Inter-ExtraBold.otf", 84), WHITE, a, dy=int(40*(1-a)), maxw=900)
         b = ease((lt - 0.4) / 0.4)
@@ -169,6 +167,78 @@ def frame(t):
         text_c(L, by0 + 210, CTA[2], font("Inter-SemiBold.otf", 50), GREY, ease((lt - 0.9)/0.4))
     return Image.alpha_composite(img, L).convert("RGB")
 
+# --- Geçiş efektleri: bölümde "gecis" alanı; yoksa sırayla döner ---
+GECISLER = ["kaydir", "zoom", "silme", "flas", "glitch", "kesme"]
+VARSAYILAN = ["zoom", "kaydir", "silme", "kaydir", "glitch", "kaydir", "flas", "silme"]
+GSURE = {"kaydir": 0.42, "zoom": 0.5, "silme": 0.45, "flas": 0.5, "glitch": 0.32, "kesme": 0.0}
+
+def io(p):  # easeInOutCubic
+    p = max(0.0, min(1.0, p)); return 4*p**3 if p < .5 else 1 - (-2*p + 2)**3 / 2
+
+def _dikey_bulanik(im, g):  # hareket bulanıklığı: dikeyde sıkıştır-aç
+    if g < 0.05: return im
+    k = max(8, int(H / (1 + 40 * g)))
+    return im.resize((W, k), Image.BILINEAR).resize((W, H), Image.BILINEAR)
+
+def _yakinlas(im, z):
+    cw, ch = int(W / z), int(H / z)
+    x, y = (W - cw) // 2, (H - ch) // 2
+    return im.crop((x, y, x + cw, y + ch)).resize((W, H), Image.BILINEAR)
+
+def gecis_uygula(tur, p, A, B, kare):
+    if tur == "kaydir":   # yukarı kaydırma (swipe), hareket bulanıklığıyla
+        e = io(p); off = int(H * e); g = math.sin(math.pi * p)
+        c = Image.new("RGB", (W, H)); c.paste(_dikey_bulanik(A, g), (0, -off)); c.paste(_dikey_bulanik(B, g), (0, H - off))
+        return c
+    if tur == "zoom":     # içeri dalış: A büyüyüp bulanıklaşır, B büyükten oturur
+        if p < 0.5:
+            q = io(p / 0.5); im = _yakinlas(A, 1 + 0.45 * q)
+            return Image.blend(im, im.filter(ImageFilter.GaussianBlur(14)), q)
+        q = io((p - 0.5) / 0.5); im = _yakinlas(B, 1.45 - 0.45 * q)
+        return Image.blend(im.filter(ImageFilter.GaussianBlur(14)), im, q)
+    if tur == "flas":     # beyaz patlama
+        beyaz = Image.new("RGB", (W, H), (255, 255, 255))
+        if p < 0.3: return Image.blend(A, beyaz, io(p / 0.3))
+        q = (p - 0.3) / 0.7
+        return Image.blend(beyaz, _yakinlas(B, 1.08 - 0.08 * ease(q)), ease(q))
+    if tur == "silme":    # neon kenarlı çapraz silme
+        e = io(p); x = -500 + (W + 1000) * e; eg = 420
+        m = Image.new("L", (W, H), 0); d = ImageDraw.Draw(m)
+        d.polygon([(-10, -10), (x + eg, -10), (x - eg, H + 10), (-10, H + 10)], fill=255)
+        c = Image.composite(B, A, m); d2 = ImageDraw.Draw(c)
+        d2.line([(x + eg, -10), (x - eg, H + 10)], fill=ACC, width=16)
+        return c
+    if tur == "glitch":   # RGB kayması + yatay dilim kırılması
+        import random
+        rnd = random.Random(kare * 7919)
+        src = A if p < 0.5 else B
+        r, g, b = src.split()
+        sh = int(30 * math.sin(math.pi * p))
+        c = Image.merge("RGB", (r.transform(src.size, Image.AFFINE, (1, 0, -sh, 0, 1, 0)), g,
+                                b.transform(src.size, Image.AFFINE, (1, 0, sh, 0, 1, 0))))
+        for _ in range(9):
+            y0 = rnd.randrange(0, H - 60); hh = rnd.randrange(20, 140); dx = rnd.randrange(-90, 90)
+            parca = (A if rnd.random() < 1 - p else B).crop((0, y0, W, y0 + hh))
+            c.paste(parca, (dx, y0))
+        return c
+    return B
+
+def frame(t, kare=0):
+    j = max(k for k in range(len(BOLUMLER)) if BOLUMLER[k][1] <= t)
+    bolum, st, du = BOLUMLER[j]
+    lt = t - st
+    img = render(j, lt)
+    if j > 0:
+        tur = bolum.get("gecis") or VARSAYILAN[(j - 1) % len(VARSAYILAN)]
+        gs = GSURE.get(tur, 0.45)
+        if gs and lt < gs:
+            onceki = BOLUMLER[j - 1]
+            A = render(j - 1, onceki[2] - 0.001 + lt)
+            img = gecis_uygula(tur, lt / gs, A, img, kare)
+    L = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    brand_bar(L, t / TOTAL)
+    return Image.alpha_composite(img.convert("RGBA"), L).convert("RGB")
+
 if __name__ == "__main__":
     if len(sys.argv) > 3:
         frame(float(sys.argv[3])).save(OUT); sys.exit()
@@ -179,6 +249,6 @@ if __name__ == "__main__":
         "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", "-preset", "medium",
         "-c:a", "aac", "-shortest", "-movflags", "+faststart", OUT], stdin=subprocess.PIPE)
     for k in range(n):
-        p.stdin.write(frame(k / FPS).tobytes())
+        p.stdin.write(frame(k / FPS, k).tobytes())
     p.stdin.close(); p.wait()
     print("ok", OUT, n, "frames")

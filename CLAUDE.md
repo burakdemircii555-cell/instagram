@@ -7,7 +7,7 @@ Ana Claude oturumu **koordinatördür**; işi .claude/agents/ altındaki ajanlar
 | Ajan | Görev | Çıktı |
 |---|---|---|
 | arastirmaci (Araştırmacı) | Viral konuları ve çok izlenen örnekleri araştırır, haftalık 4 fikir + hook | fikirler/hafta-YYYY-WW.md |
-| senarist | Fikir → sahne JSON + kaynaklar | sahneler/reel_XX.json, _kaynaklar.md |
+| senarist | Fikir → sahne JSON (seslendirme metni + sahne geçişleri) + kaynaklar | sahneler/reel_XX.json, _kaynaklar.md |
 | dogrulayici | Bağımsız bilgi kontrolü, ONAY/RED | kaynaklar dosyasına "Doğrulama" |
 | seslendirmen | "ses" metinleri → Piper seslendirme, süreleri sese göre ayarlar | sahneler/reel_XX_ses.wav, JSON süreleri |
 | gorsel-yonetmen | Bölüm başına arka plan görseli tarifi + ücretsiz üretim (Pollinations) + kontrol | sahneler/gorseller/reel_XX/*.jpg |
