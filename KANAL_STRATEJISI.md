@@ -9,18 +9,19 @@
 
 | Görev | Kim |
 |---|---|
-| Strateji, konu seçimi, içerik takvimi | Claude |
+| Kanalın CEO'su: tüm içerik kararları, strateji, konu seçimi, takvim | Claude (12 Aralık 2026'dan beri tam yetki) |
 | Araştırma, senaryo, hook, ekran yazıları | Claude |
 | Video üretimi (grafik ve animasyon, MP4) | Claude |
 | Açıklama (caption), hashtag, kapak | Claude |
-| Instagram'a yükleme, trend ses ekleme, zamanlama | Sen |
+| Instagram'a yükleme ve zamanlama | Sen |
 | Yorumlara cevap, DM | Sen (cevap taslaklarını ben yazabilirim) |
 | Haftalık istatistikleri bana getirmek | Sen, ben analiz ederim |
 
-**Haftalık döngü:**
-1. **Pazartesi:** Bana "bu haftanın videolarını hazırla" de. Ben 3-4 videoyu, açıklamaları ve hashtag'leri teslim ederim.
-2. Videoları telefona at. Videoda müzik hazır; istersen trend bir sesi çok kısık ekle ve yayınla (ya da Meta Business Suite ile zamanla).
-3. **Pazar:** Reels istatistiklerinin ekran görüntüsünü bana gönder. Ben neyin çalıştığını yorumlar, gelecek haftayı ona göre planlarım.
+**Döngü (her video kendi yayın gününde):**
+1. **Haftalık plan:** Ekip 4 günlük konu planını çıkarır. Sana gönderilmez, karar CEO'dadır.
+2. **Yayın günü sabahı:** Ekip son 48 saatin gündemine bakar, o günün videosunu en taze konuyla üretir. Bitmiş paket (video, kapak, açıklama, hashtag, saat) sana yayın saatinden en az 4 saat önce gelir.
+3. Videoyu telefona at ve yayınla. Videoda müzik hazır; istersen trend bir sesi çok kısık ekle. Yapay zekâ etiketini aç.
+4. **Pazar:** Reels istatistiklerinin ekran görüntüsünü gönder. Analist yorumlar, gelecek haftanın planı ve deneyi buna göre değişir.
 
 ---
 

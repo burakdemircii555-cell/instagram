@@ -1,0 +1,8 @@
+# Deneyler
+
+Her hafta en az 1 deney. İstatistik gelince sonuç yazılır; işe yarayan kalıcı kural olur.
+
+| Hafta | Deney | Hipotez | Video | Ölçüt | Sonuç |
+|---|---|---|---|---|---|
+| 2026-51 | Hareketli AI arka plan + seslendirme + fon müziği (eski sade grafik yerine) | Gerçekçi görsel ve ses, izlenme süresini artırır | #02-#05 | Ortalama izlenme süresi, tamamlama oranı | İstatistik bekleniyor |
+| 2026-51 | Günlük üretim (videoyu yayın günü, taze gündemle yapmak) | Gündeme yakın video daha çok keşfete düşer | #02-#05 güncellemeleri | Keşfet erişimi, paylaşım | İstatistik bekleniyor |

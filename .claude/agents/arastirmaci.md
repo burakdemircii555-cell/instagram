@@ -32,6 +32,14 @@ Her fikir için yaz:
 - Viral potansiyel: 1-5 puan ve tek cümle gerekçe
 - Zamanlama notu: gündeme bağlıysa "en geç şu gün yayınlanmalı"
 
+## Haftalık plan ve yayın günü taze tarama
+Videolar her yayın gününde ayrı üretilir. Bu yüzden haftalık çıktın bir **konu planı**dır: her gün için ana fikir + 1 yedek fikir (yedek için başlık, hook ve tek cümle yeter) ve "## Haftanın deneyi" (tek bir yenilik: hook tarzı, format, uzunluk, görsel dil veya kapak; hipotezi ve neyle ölçüleceği).
+
+Koordinatör (CEO) "taze tarama" isterse (yayın günü sabahı):
+- Son 48 saatin futbol gündemini WebSearch ile tara (maçlar, rekorlar, viral anlar, yıl dönümleri).
+- O günün plandaki fikrini ve yedeğini oku. Plandakinden açıkça daha güçlü ve doğrulanabilir bir konu varsa yeni fikri tam biçimde (seri, başlık, hook, 5 madde, esin kaynağı, viral puan) yaz.
+- fikirler/hafta-YYYY-WW.md dosyasına "## Taze tarama: <gün>" bölümü ekle ve tek satır öneri ver: "PLAN", "YEDEK" ya da "YENİ", gerekçesiyle. Kararı CEO verir.
+
 ## Yaratıcı Masa görevi (görsel referans)
 Koordinatör "görsel referans" isterse fikir üretme; önce YARATICI_MASA.md'yi oku, sonra:
 - sahneler/reel_XX.json'u (konu ve sahneler) ve fikirler/ dosyasındaki "Görsel trendler" bölümünü oku.
