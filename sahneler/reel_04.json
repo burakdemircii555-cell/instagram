@@ -4,7 +4,9 @@
     "ust": "17 MAYIS 2000",
     "vurgu": "KOPENHAG",
     "alt": "Tarihin değiştiği gece",
-    "ses": "On yedi Mayıs iki bin, Kopenhag. O unutulmaz gece."
+    "ses": "On yedi Mayıs iki bin, Kopenhag. O unutulmaz gece.",
+    "gorsel_tarif": "modern football stadium at night in Copenhagen glowing under floodlights, seen from far outside across dark water, wide angle",
+    "hareket": "yakin"
   },
   "sahneler": [
     {
@@ -14,7 +16,9 @@
       "satir2": "Hiçbir Türk takımı UEFA kupası almamıştı.",
       "alt_bilgi": "UEFA KUPASI FİNALİ",
       "ses": "UEFA Kupası finali. Türkiye'nin henüz hiç UEFA kupası yok.",
-      "sure": 4.98
+      "sure": 4.98,
+      "gorsel_tarif": "packed football stadium at night with red and yellow scarves raised in the distant crowd, floodlit green pitch, wide angle from the upper stand",
+      "hareket": "uzak"
     },
     {
       "rozet": "90'",
@@ -23,7 +27,9 @@
       "satir2": "Maç altın gollü uzatmaya gitti.",
       "alt_bilgi": "ALTIN GOL KURALI",
       "ses": "Doksan dakika, gol yok. İlk golü atan kupayı alır.",
-      "sure": 4.77
+      "sure": 4.77,
+      "gorsel_tarif": "stadium scoreboard area blurred in the background, empty floodlit pitch at night, ball resting on the centre spot, low angle",
+      "hareket": "yakin"
     },
     {
       "rozet": "UZT",
@@ -32,7 +38,9 @@
       "satir2": "Galatasaray 10 kişi kaldı.",
       "alt_bilgi": "UZATMALAR",
       "ses": "Uzatmada Hagi kırmızı kart görüyor. Galatasaray on kişi.",
-      "sure": 4.85
+      "sure": 4.85,
+      "gorsel_tarif": "referee's hand holding up a red card seen from behind against blurred floodlights at night, close-up, no face",
+      "hareket": "sag"
     },
     {
       "rozet": "120'",
@@ -41,7 +49,9 @@
       "satir2": "120 dakika sonunda yine 0-0.",
       "alt_bilgi": "MAÇIN ADAMI: TAFFAREL",
       "ses": "Kalede dünya şampiyonu Tafarel. Yüz yirmi dakika, yine gol yok.",
-      "sure": 5.24
+      "sure": 5.24,
+      "gorsel_tarif": "goalkeeper gloves resting on the grass in front of an empty floodlit goal at night, low angle close-up",
+      "hareket": "yakin"
     },
     {
       "rozet": "PEN",
@@ -50,7 +60,9 @@
       "satir2": "Galatasaray 4 penaltının 4'ünü attı.",
       "alt_bilgi": "SERİ: 4-1",
       "ses": "Arsenal iki penaltıyı direğe çarpıyor. Galatasaray dördünü de atıyor.",
-      "sure": 5.44
+      "sure": 5.44,
+      "gorsel_tarif": "football on the penalty spot facing a goal at night under floodlights, goal posts gleaming, low angle from behind the ball",
+      "hareket": "yakin"
     },
     {
       "rozet": "4-1",
@@ -59,14 +71,18 @@
       "satir2": "Türk futbolu ilk UEFA kupasını kazandı!",
       "alt_bilgi": "17 MAYIS 2000 · KOPENHAG",
       "ses": "Son penaltıda Popesku, gol! Türk futbolunun ilk UEFA kupası.",
-      "sure": 5.17
+      "sure": 5.17,
+      "gorsel_tarif": "shiny silver football trophy glowing under golden confetti on a night stadium pitch, red and yellow scarves blurred in the far background, low angle",
+      "hareket": "yakin"
     }
   ],
   "cta": {
     "soru": "O gece neredeydin?",
     "buton": "Yorumlara yaz",
     "alt": "Daha fazlası için takip et",
-    "ses": "Peki sen o gece neredeydin? Yorumlara yaz."
+    "ses": "Peki sen o gece neredeydin? Yorumlara yaz.",
+    "gorsel_tarif": "empty stadium seats at night with a single red and yellow scarf draped over one seat, soft floodlight, minimal composition",
+    "hareket": "sol"
   },
   "sure_hook": 4.16,
   "sure_cta": 3.97,

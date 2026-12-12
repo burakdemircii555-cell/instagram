@@ -5,7 +5,9 @@
     "ust": "BİR MAÇ",
     "vurgu": "149-0",
     "alt": "ve gollerin hepsi kendi kalesineydi",
-    "ses": "Bir maç yüz kırk dokuza sıfır bitti. Üstelik gollerin hepsi kendi kalesine."
+    "ses": "Bir maç yüz kırk dokuza sıfır bitti. Üstelik gollerin hepsi kendi kalesine.",
+    "gorsel_tarif": "old stadium electronic scoreboard glowing in an empty dark stadium at night, single football resting inside the goal net in foreground, low angle",
+    "hareket": "yakin"
   },
   "sahneler": [
     {
@@ -15,7 +17,9 @@
       "satir2": "Guinness'e göre 129 resmi gol attı!",
       "alt_bilgi": "SÃO PAULO · 1997-2015",
       "ses": "Bir kaleci düşün: yüz yirmi dokuz resmi gol. Kalecilerde rekor.",
-      "sure": 5.08
+      "sure": 5.08,
+      "gorsel_tarif": "goalkeeper seen from behind wearing gloves, placing the ball for a free kick on a floodlit pitch, distant goal ahead, low angle from behind",
+      "hareket": "yakin"
     },
     {
       "rozet": "4",
@@ -24,7 +28,9 @@
       "satir2": "Beşini de Real Madrid kazandı.",
       "alt_bilgi": "1956-1960 · BUGÜNKÜ ŞAMPİYONLAR LİGİ",
       "ses": "Avrupa Kupası'nın ilk beş finali... beşini de aynı takım kazandı.",
-      "sure": 4.49
+      "sure": 4.49,
+      "gorsel_tarif": "vintage black and white archival photo look, five large silver trophies lined up on a wooden table in a 1950s trophy room, soft window light, eye level",
+      "hareket": "sag"
     },
     {
       "rozet": "3",
@@ -33,7 +39,9 @@
       "satir2": "Uruguay 2-1 kazandı, kupayı aldı.",
       "alt_bilgi": "16 TEMMUZ 1950 · MARACANÃ · REKOR KALABALIK",
       "ses": "Rekor kalabalık önünde Brezilya, beraberlik yetecekken kaybetti.",
-      "sure": 4.8
+      "sure": 4.8,
+      "gorsel_tarif": "vintage black and white archival photo look, enormous packed circular football stadium in 1950 seen from the top of the stands, distant tiny players on the pitch, wide aerial angle",
+      "hareket": "uzak"
     },
     {
       "rozet": "2",
@@ -42,7 +50,9 @@
       "satir2": "Archie Thompson tek başına 13 gol attı!",
       "alt_bilgi": "11 NİSAN 2001 · ULUSLARARASI REKOR",
       "ses": "Dünya Kupası elemesinde otuz bire sıfır. Tek bir oyuncu on üç gol attı.",
-      "sure": 5.78
+      "sure": 5.78,
+      "gorsel_tarif": "empty floodlit football goal with the net bulging full of many footballs, night, low angle from the six-yard box",
+      "hareket": "yakin"
     },
     {
       "rozet": "1",
@@ -51,14 +61,18 @@
       "satir2": "149 kez kendi kalesine gol attı!",
       "alt_bilgi": "31 EKİM 2002 · MADAGASKAR · GUINNESS REKORU",
       "ses": "Önceki maçtaki hakem kararını protesto eden oyuncular, topu yüz kırk dokuz kez kendi ağlarına attı.",
-      "sure": 6.82
+      "sure": 6.82,
+      "gorsel_tarif": "dusty tropical football pitch in Madagascar at golden hour, dozens of footballs piled inside one goal net, small distant players seen from behind walking away, wide angle",
+      "hareket": "sol"
     }
   ],
   "cta": {
     "soru": "Hangisini ilk kez duydun?",
     "buton": "Yorumlara yaz",
     "alt": "Daha fazlası için takip et",
-    "ses": "Hangisini ilk kez duydun? Yorumlara yaz, daha fazlası için takip et."
+    "ses": "Hangisini ilk kez duydun? Yorumlara yaz, daha fazlası için takip et.",
+    "gorsel_tarif": "single football on the centre spot of an empty floodlit stadium at night, minimal composition, top-down angle",
+    "hareket": "yakin"
   },
   "sure_hook": 5.42,
   "sure_cta": 5.2,

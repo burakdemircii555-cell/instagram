@@ -5,7 +5,9 @@
     "ust": "20 YILLIK",
     "vurgu": "TARTIŞMA",
     "alt": "sadece kesin rakamlarla",
-    "ses": "Yirmi yıllık tartışma. Yorum yok, sadece kesinleşmiş rakamlar."
+    "ses": "Yirmi yıllık tartışma. Yorum yok, sadece kesinleşmiş rakamlar.",
+    "gorsel_tarif": "old balance scale on a dark surface with one football on each pan, perfectly level, dramatic spotlight from above, minimal composition, front angle",
+    "hareket": "yakin"
   },
   "sahneler": [
     {
@@ -15,7 +17,9 @@
       "satir2": "Ronaldo 5: 2008, 2014, 2016, 2017, 2018",
       "alt_bilgi": "BARCELONA | M. UNITED + REAL MADRID",
       "ses": "Şampiyonlar Ligi'nde Messi dört, Ronaldo beş kez kupayı kazandı.",
-      "sure": 4.64
+      "sure": 4.64,
+      "gorsel_tarif": "two identical silver football trophies standing side by side on a dark pedestal, one lit by cool blue light and one by warm red light, eye level",
+      "hareket": "sag"
     },
     {
       "rozet": "MİLLİ",
@@ -24,7 +28,9 @@
       "satir2": "Messi: 1 Dünya Kupası + 2 Copa América",
       "alt_bilgi": "2016 · 2019, 2025 | 2022 · 2021, 2024",
       "ses": "Milli formayla ikisi de büyük turnuvalarda kupa kaldırdı.",
-      "sure": 4.2
+      "sure": 4.2,
+      "gorsel_tarif": "two blank plain football shirts without numbers hanging side by side on hangers, one under cool blue light and one under warm red light, dark background",
+      "hareket": "yakin"
     },
     {
       "rozet": "BALLON",
@@ -33,7 +39,9 @@
       "satir2": "Messi: 8 Ballon d'Or",
       "alt_bilgi": "2026 TÖRENİ SONRASI GÜNCEL",
       "ses": "Altın Top'ta Ronaldo beş, Messi sekiz kez kazandı.",
-      "sure": 4.0
+      "sure": 4.0,
+      "gorsel_tarif": "two golden footballs on separate dark pedestals, one lit with cool blue light and one with warm red light, dark studio, low angle",
+      "hareket": "yakin"
     },
     {
       "rozet": "LİG",
@@ -42,14 +50,18 @@
       "satir2": "Ronaldo: 5 ülke, 4'ünde lig şampiyonu",
       "alt_bilgi": "İKİ FARKLI YOL",
       "ses": "Messi İspanya, Fransa ve A Be De'de; Ronaldo Portekiz'den Suudi Arabistan'a beş ülkede oynadı.",
-      "sure": 6.4
+      "sure": 6.4,
+      "gorsel_tarif": "vintage world map on a table with two footballs and two paths of pins and string crossing different countries, warm desk lamp light, top-down angle",
+      "hareket": "uzak"
     }
   ],
   "cta": {
     "soru": "Messi mi, Ronaldo mu? Tek kelime yaz",
     "buton": "Yorumlara yaz",
     "alt": "Karar senin",
-    "ses": "Karar senin. Messi mi, Ronaldo mu? Yorumlara tek kelime yaz."
+    "ses": "Karar senin. Messi mi, Ronaldo mu? Yorumlara tek kelime yaz.",
+    "gorsel_tarif": "two footballs facing each other on the centre line of a dark empty pitch, one under a blue spotlight and one under a red spotlight, minimal composition, low angle",
+    "hareket": "yakin"
   },
   "sure_hook": 5.03,
   "sure_cta": 5.24,

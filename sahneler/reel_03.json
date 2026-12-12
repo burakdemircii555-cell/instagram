@@ -4,7 +4,9 @@
     "ust": "3 İPUCU, 1 EFSANE",
     "vurgu": "KİM?",
     "alt": "3 ipucunda bilemezsen futbolsever değilsin.",
-    "ses": "Üç ipucu, tek efsane. Bakalım kaçıncısında bileceksin."
+    "ses": "Üç ipucu, tek efsane. Bakalım kaçıncısında bileceksin.",
+    "gorsel_tarif": "single football under one dramatic spotlight on a dark stage with smoke, mysterious atmosphere, minimal composition, front angle",
+    "hareket": "yakin"
   },
   "sahneler": [
     {
@@ -14,7 +16,9 @@
       "satir2": "25 sezon TEK bir kulüpte oynadı.",
       "alt_bilgi": "1985 - 2009",
       "ses": "İlk ipucu: yirmi beş sezon boyunca hiç kulüp değiştirmedi.",
-      "sure": 4.52
+      "sure": 4.52,
+      "gorsel_tarif": "one pair of worn football boots hanging on a hook in an empty old dressing room, warm window light, calendar pages scattered on the floor, close-up",
+      "hareket": "sag"
     },
     {
       "rozet": "İPUCU 2",
@@ -23,7 +27,9 @@
       "satir2": "40 yıl sonra, aynı kulüpte, sıra ondaydı.",
       "alt_bilgi": "İKİSİ DE KAPTAN · 1963 / 2003",
       "ses": "Babası Avrupa Kupası'nı kaptan olarak kaldırdı. Kırk yıl sonra, aynı kulüpte, o da.",
-      "sure": 6.13
+      "sure": 6.13,
+      "gorsel_tarif": "vintage black and white archival photo look, an old silver European trophy on a pedestal in an empty dim museum hall, soft side light, eye level",
+      "hareket": "yakin"
     },
     {
       "rozet": "İPUCU 3",
@@ -32,7 +38,9 @@
       "satir2": "Oğulları A takımda oynarsa giyebilir.",
       "alt_bilgi": "3 NUMARA · 2009",
       "ses": "Son ipucu: forması emekliye ayrıldı. Ancak oğulları A takımda oynarsa giyebilir.",
-      "sure": 6.4
+      "sure": 6.4,
+      "gorsel_tarif": "plain white football shirt with a large number 3 on the back hanging alone inside a glass display frame on a dark wall, spotlight from above, front angle",
+      "hareket": "yakin"
     },
     {
       "rozet": "?",
@@ -41,7 +49,9 @@
       "satir2": "Cevap 3 saniye sonra...",
       "alt_bilgi": "3 · 2 · 1",
       "ses": "Cevabın ne?",
-      "sure": 4.0
+      "sure": 4.0,
+      "gorsel_tarif": "large empty floodlit stadium at night with fog, a single football on the centre spot, suspenseful mood, wide low angle",
+      "hareket": "uzak"
     },
     {
       "rozet": "CEVAP",
@@ -50,14 +60,18 @@
       "satir2": "5 kez Avrupa Kupası / Şampiyonlar Ligi!",
       "alt_bilgi": "1989 · 1990 · 1994 · 2003 · 2007",
       "ses": "Cevap: Paolo Maldini! Milan'la tam beş kez Avrupa'nın zirvesine çıktı.",
-      "sure": 5.59
+      "sure": 5.59,
+      "gorsel_tarif": "black and white silhouette of a footballer seen from behind wearing a shirt with number 3, standing in a stadium tunnel facing the bright pitch, back view, no face visible",
+      "hareket": "yakin"
     }
   ],
   "cta": {
     "soru": "Kaçıncı ipucunda bildin?",
     "buton": "Yorumlara yaz",
     "alt": "Daha fazlası için takip et",
-    "ses": "Sen kaçıncı ipucunda bildin? Yorumlara yaz, takipte kal."
+    "ses": "Sen kaçıncı ipucunda bildin? Yorumlara yaz, takipte kal.",
+    "gorsel_tarif": "football resting on a white line of a dark empty pitch under a single spotlight, minimal composition, low angle",
+    "hareket": "sol"
   },
   "sure_hook": 4.63,
   "sure_cta": 4.94,
