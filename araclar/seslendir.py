@@ -121,6 +121,7 @@ def main():
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(oran)
         w.writeframes(ornek.tobytes())
     spec["ses_dosyasi"] = ses_adi
+    spec["ses_konusma"] = ses_adi  # fon_muzik.py bunu kullanır; müzik yeniden karıştırılmalı
     spec["ses_motoru"] = motor
     with open(a.json, "w", encoding="utf-8") as f:
         json.dump(spec, f, ensure_ascii=False, indent=2)

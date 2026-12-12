@@ -19,7 +19,7 @@
 
 **Haftalık döngü:**
 1. **Pazartesi:** Bana "bu haftanın videolarını hazırla" de. Ben 3-4 videoyu, açıklamaları ve hashtag'leri teslim ederim.
-2. Videoları telefona at. Instagram'da trend olan bir ses ekle ve yayınla (ya da Meta Business Suite ile zamanla).
+2. Videoları telefona at. Videoda müzik hazır; istersen trend bir sesi çok kısık ekle ve yayınla (ya da Meta Business Suite ile zamanla).
 3. **Pazar:** Reels istatistiklerinin ekran görüntüsünü bana gönder. Ben neyin çalıştığını yorumlar, gelecek haftayı ona göre planlarım.
 
 ---
@@ -36,7 +36,7 @@ En çok izlenen futbol sayfalarının çoğu **maç görüntüsü** kullanır. B
 
 Görseller **tamamen bizim üretimimiz:** grafikler, istatistik kartları, taktik tahtası animasyonları, skor tabelaları. Basın fotoğrafı ve maç klibi kullanmıyoruz.
 
-**Müzik:** Videolar sessiz teslim edilir. Sesi Instagram uygulamasında, kendi müzik kütüphanesinden eklersin. Trend ses kullanmak erişimi artırır. Hesabı **"İçerik Üreticisi" (Creator)** hesabı olarak aç. "İşletme" hesaplarında müzik kütüphanesi genelde kısıtlıdır.
+**Müzik:** Videolar seslendirme + kendi ürettiğimiz telifsiz, kısık fon müziğiyle teslim edilir (Seslendirmen besteler). Instagram'da ayrıca müzik eklemen gerekmez. Trend bir ses eklemek istersen videonun orijinal sesini kapatma, trend sesi %5-10'da tut. Hesabı **"İçerik Üreticisi" (Creator)** hesabı olarak aç. "İşletme" hesaplarında müzik kütüphanesi genelde kısıtlıdır.
 
 ---
 
