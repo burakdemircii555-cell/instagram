@@ -14,7 +14,8 @@
       "satir1": "Kaleciydi ama frikik ve penaltıları o atardı.",
       "satir2": "Guinness'e göre 129 resmi gol attı!",
       "alt_bilgi": "SÃO PAULO · 1997-2015",
-      "ses": "Bir kaleci düşün: yüz yirmi dokuz resmi gol. Kalecilerde rekor."
+      "ses": "Bir kaleci düşün: yüz yirmi dokuz resmi gol. Kalecilerde rekor.",
+      "sure": 5.08
     },
     {
       "rozet": "4",
@@ -22,7 +23,8 @@
       "satir1": "İlk 5 Avrupa Kupası düzenlendi.",
       "satir2": "Beşini de Real Madrid kazandı.",
       "alt_bilgi": "1956-1960 · BUGÜNKÜ ŞAMPİYONLAR LİGİ",
-      "ses": "Avrupa Kupası'nın ilk beş finali... beşini de aynı takım kazandı."
+      "ses": "Avrupa Kupası'nın ilk beş finali... beşini de aynı takım kazandı.",
+      "sure": 4.49
     },
     {
       "rozet": "3",
@@ -30,7 +32,8 @@
       "satir1": "Brezilya'ya evinde beraberlik yetiyordu.",
       "satir2": "Uruguay 2-1 kazandı, kupayı aldı.",
       "alt_bilgi": "16 TEMMUZ 1950 · MARACANÃ · REKOR KALABALIK",
-      "ses": "Rekor kalabalık önünde Brezilya, beraberlik yetecekken kaybetti."
+      "ses": "Rekor kalabalık önünde Brezilya, beraberlik yetecekken kaybetti.",
+      "sure": 4.8
     },
     {
       "rozet": "2",
@@ -38,7 +41,8 @@
       "satir1": "Dünya Kupası elemelerinde bir maç.",
       "satir2": "Archie Thompson tek başına 13 gol attı!",
       "alt_bilgi": "11 NİSAN 2001 · ULUSLARARASI REKOR",
-      "ses": "Dünya Kupası elemesinde otuz bire sıfır. Tek bir oyuncu on üç gol attı."
+      "ses": "Dünya Kupası elemesinde otuz bire sıfır. Tek bir oyuncu on üç gol attı.",
+      "sure": 5.78
     },
     {
       "rozet": "1",
@@ -46,7 +50,8 @@
       "satir1": "Emyrne, önceki maçtaki hakemi protesto etti.",
       "satir2": "149 kez kendi kalesine gol attı!",
       "alt_bilgi": "31 EKİM 2002 · MADAGASKAR · GUINNESS REKORU",
-      "ses": "Önceki maçtaki hakem kararını protesto eden oyuncular, topu yüz kırk dokuz kez kendi ağlarına attı."
+      "ses": "Önceki maçtaki hakem kararını protesto eden oyuncular, topu yüz kırk dokuz kez kendi ağlarına attı.",
+      "sure": 6.82
     }
   ],
   "cta": {
@@ -54,5 +59,8 @@
     "buton": "Yorumlara yaz",
     "alt": "Daha fazlası için takip et",
     "ses": "Hangisini ilk kez duydun? Yorumlara yaz, daha fazlası için takip et."
-  }
+  },
+  "sure_hook": 5.42,
+  "sure_cta": 5.2,
+  "ses_dosyasi": "reel_02_ses.wav"
 }
