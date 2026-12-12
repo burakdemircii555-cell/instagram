@@ -6,7 +6,9 @@
     "alt": "Tarihin değiştiği gece",
     "ses": "On yedi Mayıs iki bin, Kopenhag. O unutulmaz gece.",
     "gorsel_tarif": "modern football stadium at night in Copenhagen glowing under floodlights, seen from far outside across dark water, wide angle",
-    "hareket": "yakin"
+    "hareket": "yakin",
+    "gorsel_tohum": 2642,
+    "gorsel": "gorseller/reel_04/hook.jpg"
   },
   "sahneler": [
     {
@@ -18,7 +20,9 @@
       "ses": "UEFA Kupası finali. Türkiye'nin henüz hiç UEFA kupası yok.",
       "sure": 4.98,
       "gorsel_tarif": "packed football stadium at night with red and yellow scarves raised in the distant crowd, floodlit green pitch, wide angle from the upper stand",
-      "hareket": "uzak"
+      "hareket": "uzak",
+      "gorsel_tohum": 538,
+      "gorsel": "gorseller/reel_04/s1.jpg"
     },
     {
       "rozet": "90'",
@@ -28,8 +32,10 @@
       "alt_bilgi": "ALTIN GOL KURALI",
       "ses": "Doksan dakika, gol yok. İlk golü atan kupayı alır.",
       "sure": 4.77,
-      "gorsel_tarif": "stadium scoreboard area blurred in the background, empty floodlit pitch at night, ball resting on the centre spot, low angle",
-      "hareket": "yakin"
+      "gorsel_tarif": "wide view of a floodlit football pitch at night with the white centre circle and halfway line, empty grass, stadium stands glowing in the distance, high angle",
+      "hareket": "yakin",
+      "gorsel_tohum": 857,
+      "gorsel": "gorseller/reel_04/s2.jpg"
     },
     {
       "rozet": "UZT",
@@ -39,8 +45,10 @@
       "alt_bilgi": "UZATMALAR",
       "ses": "Uzatmada Hagi kırmızı kart görüyor. Galatasaray on kişi.",
       "sure": 4.85,
-      "gorsel_tarif": "referee's hand holding up a red card seen from behind against blurred floodlights at night, close-up, no face",
-      "hareket": "sag"
+      "gorsel_tarif": "referee seen from behind at a distance raising a red card in the air on a floodlit football pitch at night, back view silhouette, wide angle",
+      "hareket": "sag",
+      "gorsel_tohum": 2344,
+      "gorsel": "gorseller/reel_04/s3.jpg"
     },
     {
       "rozet": "120'",
@@ -50,8 +58,10 @@
       "alt_bilgi": "MAÇIN ADAMI: TAFFAREL",
       "ses": "Kalede dünya şampiyonu Tafarel. Yüz yirmi dakika, yine gol yok.",
       "sure": 5.24,
-      "gorsel_tarif": "goalkeeper gloves resting on the grass in front of an empty floodlit goal at night, low angle close-up",
-      "hareket": "yakin"
+      "gorsel_tarif": "empty football goal at night under floodlights seen from the penalty spot, white net glowing, goal line on the grass, low angle",
+      "hareket": "yakin",
+      "gorsel_tohum": 6788,
+      "gorsel": "gorseller/reel_04/s4.jpg"
     },
     {
       "rozet": "PEN",
@@ -62,7 +72,9 @@
       "ses": "Arsenal iki penaltıyı direğe çarpıyor. Galatasaray dördünü de atıyor.",
       "sure": 5.44,
       "gorsel_tarif": "football on the penalty spot facing a goal at night under floodlights, goal posts gleaming, low angle from behind the ball",
-      "hareket": "yakin"
+      "hareket": "yakin",
+      "gorsel_tohum": 5809,
+      "gorsel": "gorseller/reel_04/s5.jpg"
     },
     {
       "rozet": "4-1",
@@ -72,8 +84,10 @@
       "alt_bilgi": "17 MAYIS 2000 · KOPENHAG",
       "ses": "Son penaltıda Popesku, gol! Türk futbolunun ilk UEFA kupası.",
       "sure": 5.17,
-      "gorsel_tarif": "shiny silver football trophy glowing under golden confetti on a night stadium pitch, red and yellow scarves blurred in the far background, low angle",
-      "hareket": "yakin"
+      "gorsel_tarif": "large tall silver football trophy with a wide ornate bowl standing on the grass of a night stadium, golden confetti falling, red and yellow blurred lights behind, low angle",
+      "hareket": "yakin",
+      "gorsel_tohum": 7624,
+      "gorsel": "gorseller/reel_04/s6.jpg"
     }
   ],
   "cta": {
@@ -82,7 +96,9 @@
     "alt": "Daha fazlası için takip et",
     "ses": "Peki sen o gece neredeydin? Yorumlara yaz.",
     "gorsel_tarif": "empty stadium seats at night with a single red and yellow scarf draped over one seat, soft floodlight, minimal composition",
-    "hareket": "sol"
+    "hareket": "sol",
+    "gorsel_tohum": 8602,
+    "gorsel": "gorseller/reel_04/cta.jpg"
   },
   "sure_hook": 4.16,
   "sure_cta": 3.97,

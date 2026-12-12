@@ -5,9 +5,9 @@
     "vurgu": "KİM?",
     "alt": "3 ipucunda bilemezsen futbolsever değilsin.",
     "ses": "Üç ipucu, tek efsane. Bakalım kaçıncısında bileceksin.",
-    "gorsel_tarif": "single football under one dramatic spotlight on a dark stage with smoke, mysterious atmosphere, minimal composition, front angle",
+    "gorsel_tarif": "single white football glowing under one spotlight beam on a dark empty floor with light smoke, no people, minimal composition, front angle",
     "hareket": "yakin",
-    "gorsel_tohum": 994,
+    "gorsel_tohum": 1095,
     "gorsel": "gorseller/reel_03/hook.jpg"
   },
   "sahneler": [
@@ -19,9 +19,9 @@
       "alt_bilgi": "1985 - 2009",
       "ses": "İlk ipucu: yirmi beş sezon boyunca hiç kulüp değiştirmedi.",
       "sure": 4.52,
-      "gorsel_tarif": "one pair of worn football boots hanging on a hook in an empty old dressing room, warm window light, calendar pages scattered on the floor, close-up",
+      "gorsel_tarif": "old pair of black football boots hanging by their laces from a wooden peg in an empty vintage dressing room, warm window light, close-up",
       "hareket": "sag",
-      "gorsel_tohum": 4605,
+      "gorsel_tohum": 4706,
       "gorsel": "gorseller/reel_03/s1.jpg"
     },
     {
@@ -59,7 +59,9 @@
       "ses": "Cevabın ne?",
       "sure": 4.0,
       "gorsel_tarif": "large empty floodlit stadium at night with fog, a single football on the centre spot, suspenseful mood, wide low angle",
-      "hareket": "uzak"
+      "hareket": "uzak",
+      "gorsel_tohum": 1972,
+      "gorsel": "gorseller/reel_03/s4.jpg"
     },
     {
       "rozet": "CEVAP",
@@ -70,7 +72,9 @@
       "ses": "Cevap: Paolo Maldini! Milan'la tam beş kez Avrupa'nın zirvesine çıktı.",
       "sure": 5.59,
       "gorsel_tarif": "black and white silhouette of a footballer seen from behind wearing a shirt with number 3, standing in a stadium tunnel facing the bright pitch, back view, no face visible",
-      "hareket": "yakin"
+      "hareket": "yakin",
+      "gorsel_tohum": 2422,
+      "gorsel": "gorseller/reel_03/s5.jpg"
     }
   ],
   "cta": {
@@ -78,8 +82,10 @@
     "buton": "Yorumlara yaz",
     "alt": "Daha fazlası için takip et",
     "ses": "Sen kaçıncı ipucunda bildin? Yorumlara yaz, takipte kal.",
-    "gorsel_tarif": "football resting on a white line of a dark empty pitch under a single spotlight, minimal composition, low angle",
-    "hareket": "sol"
+    "gorsel_tarif": "white football resting on the white touchline of a dark grass pitch at night under a single spotlight, no people, minimal composition, low angle",
+    "hareket": "sol",
+    "gorsel_tohum": 2974,
+    "gorsel": "gorseller/reel_03/cta.jpg"
   },
   "sure_hook": 4.63,
   "sure_cta": 4.94,
