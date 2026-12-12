@@ -21,6 +21,9 @@ button{font:500 15px Rubik,sans-serif;min-height:44px;padding:0 18px;border-radi
 button:hover{border-color:var(--acc)}
 button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 #play{background:var(--acc);color:#1d1712;border-color:var(--acc)}
+.live{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:22px;background:#e63946;color:#fff;font-weight:500}
+.live::before{content:"";width:10px;height:10px;border-radius:50%;background:#fff;animation:pulse .8s infinite alternate}
+[hidden]{display:none!important}
 .scene{position:relative;border-radius:18px;overflow:hidden;background:#e9dfd0}
 .scene svg{display:block;width:100%;height:auto}
 .bub{position:absolute;transform:translate(-50%,-100%);background:#fff8ec;color:#1d1712;border-radius:14px;padding:8px 12px;font-size:14px;line-height:1.35;max-width:min(250px,48%);box-shadow:0 6px 0 rgba(0,0,0,.18);transition:left .3s,top .3s,opacity .3s;pointer-events:none}
@@ -65,6 +68,7 @@ li b{color:var(--acc);font-weight:500}
     <p>UZATMA DAKİKASI ekibinin bir haftası: her masada bir ajan oturuyor, sarı dosya işin kendisi.</p>
   </div>
   <div class="ctl">
+    <span class="live" id="live" hidden>Canlı</span>
     <button id="play" type="button">Duraklat</button>
     <button id="spd" type="button">Hız: 1x</button>
     <button id="rst" type="button">Baştan</button>
@@ -75,7 +79,7 @@ li b{color:var(--acc);font-weight:500}
     <svg id="svg" viewBox="0 0 1200 700" role="img" aria-label="Altı ajanın masalarında çalıştığı ofis çizimi"></svg>
     <div class="bub" id="bub"><b id="bn">Claude</b><span id="bt">Hazırlanıyor…</span></div>
   </div>
-  <p class="note">Canlandırma: örnek bir haftanın akışı. Ajanlara canlı bağlı değil.</p>
+  <p class="note" id="note">Canlandırma: örnek bir haftanın akışı. Ekip gerçekten çalışırken bu sayfa kendiliğinden canlı moda geçer.</p>
   <div class="grid">
     <section>
       <h2>Bu haftanın videoları</h2>
@@ -251,11 +255,13 @@ function addLog(k,txt){
   while(log.children.length>8)log.lastChild.remove();
 }
 const reelsEl=document.getElementById('reels');
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function drawReels(cur){
-  reelsEl.innerHTML=reels.map((r,i)=>`<div class="card"><div class="t">#${r.n} ${r.t}<span>Yayın: ${r.day}</span></div>
+  reelsEl.innerHTML=reels.length?'':'<div class="card">Henüz video yok. Fikirler onaylanınca burada görünür.</div>';
+  reelsEl.innerHTML+=reels.map((r,i)=>`<div class="card"><div class="t">#${esc(r.n)} ${esc(r.t)}<span>Yayın: ${esc(r.day)}</span></div>
     <div class="bar">${stages.map((_,j)=>`<i class="${j<r.st?'d':j===r.st&&cur===i?'n':j===r.st&&r.st===4?'d':''}"></i>`).join('')}</div>
     <div class="lbl">${stages.map(s=>`<span>${s}</span>`).join('')}</div></div>`).join('');
-  reels.forEach((r,i)=>document.getElementById('wb'+i).setAttribute('width',Math.max(0,(r.st+1)/5*114)));
+  [0,1,2,3].forEach(i=>{const r=reels[i],w=document.getElementById('wb'+i);if(w)w.setAttribute('width',r?Math.max(0,(r.st+1)/5*114):0)});
 }
 function script(){
   const S=[{a:'koord',t:'Pazartesi. Bu haftanın 4 videosunu başlatıyorum.'},
@@ -297,6 +303,37 @@ play.addEventListener('click',()=>{paused=!paused;play.textContent=paused?'Oynat
 spd.addEventListener('click',()=>{speed=speed===1?2:speed===2?4:1;spd.textContent=`Hız: ${speed}x`});
 document.getElementById('rst').addEventListener('click',()=>{paused=false;play.textContent='Duraklat';start()});
 start();
+
+// --- Canlı mod: koordinatör ofis/durum belgesini günceller ---
+let live=false,lastAkt=null,queue=Promise.resolve();
+function goLive(d){
+  if(!live){live=true;run++;paused=false;
+    document.getElementById('live').hidden=false;play.hidden=true;spd.hidden=true;document.getElementById('rst').hidden=true;
+    document.getElementById('note').textContent='Canlı: ekip şu an gerçekten çalışıyor. Bu sayfa her adımda kendiliğinden güncellenir.';
+    document.querySelectorAll('.p.on').forEach(e=>e.classList.remove('on'));bub.style.opacity=0;}
+  const tok=run;
+  reels.length=0;(Array.isArray(d.reels)?d.reels:[]).slice(0,4).forEach(r=>reels.push({n:r.n,t:r.t,day:r.day||'-',st:Number(r.st)}));
+  const cur=reels.findIndex(r=>r.st>=0&&r.st<4);
+  drawReels(cur);
+  log.innerHTML='';
+  (Array.isArray(d.log)?d.log:[]).slice(-8).reverse().forEach(e=>{
+    const li=document.createElement('li'),tm=document.createElement('time'),sp=document.createElement('span'),b=document.createElement('b');
+    tm.textContent=e.z||'';b.textContent=(A[e.a]||{n:e.a}).n;sp.append(b,' '+(e.t||''));li.append(tm,sp);log.append(li);
+  });
+  const k=A[d.aktif]?d.aktif:null;
+  queue=queue.then(async()=>{
+    if(!k){document.querySelectorAll('.p.on').forEach(e=>e.classList.remove('on'));bub.style.opacity=0;lastAkt=null;return}
+    if(k!==lastAkt){await fly(k,tok);lastAkt=k}
+    bub.style.opacity=1;say(k,d.metin||'');
+  }).catch(()=>{});
+}
+(async()=>{
+  try{
+    const db=await window.claude?.use?.('db');
+    if(!db)return;
+    db.doc('ofis/durum').onSnapshot(s=>{if(s.exists)goLive(s.data())},()=>{});
+  }catch(e){}
+})();
 }
 </script>
 </body>
