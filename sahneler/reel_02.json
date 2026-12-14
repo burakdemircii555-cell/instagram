@@ -1,6 +1,7 @@
 {
   "marka": "UZATMA DAKİKASI",
   "sure_sahne": 5,
+  "dongu": true,
   "hook": {
     "ust": "BİR MAÇ",
     "vurgu": "149-0",
@@ -19,6 +20,7 @@
       "satir2": "Guinness'e göre 129 resmi gol attı!",
       "alt_bilgi": "SÃO PAULO · 1997-2015",
       "ses": "Bir kaleci düşün: yüz yirmi dokuz resmi gol. Kalecilerde rekor.",
+      "gecis": "zoom",
       "sure": 5.08,
       "gorsel_tarif": "pair of goalkeeper gloves lying on the grass next to a football at the edge of the penalty box, floodlit goal blurred in the background, night, low angle",
       "hareket": "yakin",
@@ -32,7 +34,8 @@
       "satir2": "Beşini de Real Madrid kazandı.",
       "alt_bilgi": "1956-1960 · BUGÜNKÜ ŞAMPİYONLAR LİGİ",
       "ses": "Avrupa Kupası'nın ilk beş finali... beşini de aynı takım kazandı.",
-      "sure": 4.49,
+      "gecis": "kaydir",
+      "sure": 4.45,
       "gorsel_tarif": "vintage black and white archival photo look, five shiny silver football cups in a row on a wooden shelf in an old trophy cabinet, soft light, front view",
       "hareket": "sag",
       "gorsel_tohum": 9068,
@@ -45,7 +48,8 @@
       "satir2": "Uruguay 2-1 kazandı, kupayı aldı.",
       "alt_bilgi": "16 TEMMUZ 1950 · MARACANÃ · REKOR KALABALIK",
       "ses": "Rekor kalabalık önünde Brezilya, beraberlik yetecekken kaybetti.",
-      "sure": 4.8,
+      "gecis": "kaydir",
+      "sure": 4.78,
       "gorsel_tarif": "vintage black and white archival photo look, enormous packed circular football stadium in 1950 seen from the top of the stands, distant tiny players on the pitch, wide aerial angle",
       "hareket": "uzak",
       "gorsel_tohum": 1072,
@@ -58,7 +62,8 @@
       "satir2": "Archie Thompson tek başına 13 gol attı!",
       "alt_bilgi": "11 NİSAN 2001 · ULUSLARARASI REKOR",
       "ses": "Dünya Kupası elemesinde otuz bire sıfır. Tek bir oyuncu on üç gol attı.",
-      "sure": 5.78,
+      "gecis": "flas",
+      "sure": 5.84,
       "gorsel_tarif": "football goal at night under floodlights with the white net completely filled with dozens of white footballs, view from the penalty area, low angle",
       "hareket": "yakin",
       "gorsel_tohum": 6066,
@@ -71,7 +76,8 @@
       "satir2": "149 kez kendi kalesine gol attı!",
       "alt_bilgi": "31 EKİM 2002 · MADAGASKAR · GUINNESS REKORU",
       "ses": "Önceki maçtaki hakem kararını protesto eden oyuncular, topu yüz kırk dokuz kez kendi ağlarına attı.",
-      "sure": 6.82,
+      "gecis": "glitch",
+      "sure": 6.69,
       "gorsel_tarif": "rural dirt football pitch at sunset, one wooden goal with its net overflowing with many old footballs, empty field, wide angle",
       "hareket": "sol",
       "gorsel_tohum": 448,
@@ -81,14 +87,21 @@
   "cta": {
     "soru": "Hangisini ilk kez duydun?",
     "buton": "Yorumlara yaz",
-    "alt": "Daha fazlası için takip et",
-    "ses": "Hangisini ilk kez duydun? Yorumlara yaz, daha fazlası için takip et.",
-    "gorsel_tarif": "single football on green grass at night under a soft spotlight, dark empty stadium blurred behind, simple minimal composition, low angle",
-    "hareket": "yakin",
-    "gorsel_tohum": 7504,
-    "gorsel": "gorseller/reel_02/cta.jpg"
+    "alt": "Takip et, devamı geliyor",
+    "ses": "Hangisini ilk kez duydun? Yorumlara yaz, takip et. Ama en inanılmazı hâlâ şu:",
+    "gecis": "kaydir",
+    "gorsel_tarif": "old stadium electronic scoreboard glowing in an empty dark stadium at night, single football resting inside the goal net in foreground, low angle",
+    "hareket": "uzak",
+    "gorsel_tohum": 8474,
+    "gorsel": "gorseller/reel_02/hook.jpg"
   },
-  "sure_hook": 5.42,
-  "sure_cta": 5.2,
-  "ses_dosyasi": "reel_02_ses.wav"
+  "sure_hook": 5.39,
+  "sure_cta": 6.51,
+  "ses_dosyasi": "reel_02_mix.wav",
+  "ses_konusma": "reel_02_ses.wav",
+  "ses_motoru": "piper",
+  "muzik": {
+    "ruh": "gerilim",
+    "seviye": 0.18
+  }
 }
