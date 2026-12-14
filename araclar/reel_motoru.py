@@ -223,6 +223,8 @@ def gecis_uygula(tur, p, A, B, kare):
         return c
     return B
 
+DONGU_SURE = 0.5
+
 def frame(t, kare=0):
     j = max(k for k in range(len(BOLUMLER)) if BOLUMLER[k][1] <= t)
     bolum, st, du = BOLUMLER[j]
@@ -235,8 +237,14 @@ def frame(t, kare=0):
             onceki = BOLUMLER[j - 1]
             A = render(j - 1, onceki[2] - 0.001 + lt)
             img = gecis_uygula(tur, lt / gs, A, img, kare)
+    frac = t / TOTAL
+    # Döngü bitişi: son DONGU_SURE saniyede hook'un ilk karesine geçilir; video başa sardığında kesinti görünmez.
+    if SPEC.get("dongu") and t >= TOTAL - DONGU_SURE:
+        q = (t - (TOTAL - DONGU_SURE)) / DONGU_SURE
+        img = gecis_uygula(SPEC.get("dongu_gecis", "zoom"), q, img, render(0, 0.0), kare)
+        frac *= 1 - ease(q)  # ilerleme çubuğu da başa döner
     L = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    brand_bar(L, t / TOTAL)
+    brand_bar(L, frac)
     return Image.alpha_composite(img.convert("RGBA"), L).convert("RGB")
 
 if __name__ == "__main__":

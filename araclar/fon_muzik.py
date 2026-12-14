@@ -67,7 +67,7 @@ def ekle(buf, sig, bas, kanal=None, gain=1.0):
     if kanal is None: buf[i:i + len(sig)] += gain * (sig if sig.ndim == 2 else sig[:, None])
     else: buf[i:i + len(sig), kanal] += gain * sig
 
-def besteleyin(ruh, sure, tohum):
+def besteleyin(ruh, sure, tohum, dongu=False):
     R = RUHLAR[ruh]; rnd = np.random.default_rng(tohum)
     beat = 60 / R["bpm"]; bar = 4 * beat
     n = int(sure * SR)
@@ -104,8 +104,8 @@ def besteleyin(ruh, sure, tohum):
                 if v == 2: ekle(muz, tom(int(0.5 * SR)), tv, gain=0.6)
                 if v == 3 and b % 2 == 1:
                     ekle(muz, tom(int(0.3 * SR), 120), tv, gain=0.4); ekle(muz, tom(int(0.3 * SR), 110), tv + beat / 2, gain=0.4)
-    # başta yumuşak giriş, sonda çıkış
-    muz *= zarf(n, 1.2, 2.0)[:, None]
+    # başta yumuşak giriş, sonda çıkış (döngü bitişli videoda kısa: başa sarınca kopukluk olmasın)
+    muz *= (zarf(n, 0.08, 0.25) if dongu else zarf(n, 1.2, 2.0))[:, None]
     return muz / (np.abs(muz).max() + 1e-9) * 0.89
 
 def wav_yaz(yol, x):
@@ -129,7 +129,7 @@ def main():
     if not konusma or konusma.endswith("_mix.wav"):
         sys.exit("Önce seslendirme yapılmalı: python3 araclar/seslendir.py " + a.json)
     sure = d.get("sure_hook", 3.0) + sum(float(s.get("sure", d.get("sure_sahne", 5.0))) for s in d["sahneler"]) + d.get("sure_cta", 3.5)
-    muz = besteleyin(ruh, sure + 0.5, zlib.crc32(ad.encode()))
+    muz = besteleyin(ruh, sure + (0.0 if d.get("dongu") else 0.5), zlib.crc32(ad.encode()), bool(d.get("dongu")))
     m_yol = os.path.join(jdir, ad + "_muzik.wav"); wav_yaz(m_yol, muz)
     mix_ad = ad + "_mix.wav"
     # konuşma: 44.1k stereo; müzik: seviye + hafif yankı, konuşma varken kısılır
