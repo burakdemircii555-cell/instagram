@@ -128,12 +128,12 @@ def render(j, lt):
     L = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     t = st + lt
     if j == 0:
-        p = t / 0.45
-        y = text_c(L, 640, HOOK[0], font("Inter-ExtraBold.otf", 92), WHITE, ease(p), dy=int(60*(1-ease(p))))
-        s = ease((t - 0.25) / 0.4)
-        f2 = font("Inter-ExtraBold.otf", int(150 * (0.6 + 0.4 * s)))
-        text_c(L, y + 10, HOOK[1], f2, ACC, s)
-        text_c(L, 1180, HOOK[2], font("Inter-SemiBold.otf", 54), WHITE, ease((t - 0.8) / 0.5), maxw=820)
+        # Açılış ilk kareden itibaren okunur (akışta boş kare = kaydırıp geçme). Vurgu büyükten "çarparak" oturur.
+        y = text_c(L, 640, HOOK[0], font("Inter-ExtraBold.otf", 92), WHITE, 1.0)
+        s = ease(t / 0.35)
+        f2 = font("Inter-ExtraBold.otf", int(150 * (1.25 - 0.25 * s)))
+        text_c(L, y + 10, HOOK[1], f2, ACC, 1.0)
+        text_c(L, 1180, HOOK[2], font("Inter-SemiBold.otf", 54), WHITE, ease((t - 0.5) / 0.4), maxw=820)
     elif j <= len(ITEMS):
         i = j - 1
         num, title, l1, l2, yr = ITEMS[i]
