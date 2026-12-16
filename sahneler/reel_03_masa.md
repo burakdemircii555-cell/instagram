@@ -44,3 +44,44 @@ Mevcut hook.jpg: koyu boş zemin, sol üstte tek sönük lamba; odak noktası yo
 
 `@gorsel-yonetmen` Hook silüetinde Pollinations yüz detayı veya numara/yazı üretirse yedek tarife (havada top + projektör halesi) geç; ikisinde de odak noktası kadraj merkezinde ve parlak olmalı. s5'teki saç (at kuyruğu) belirgin; yenilemen gerekmiyor ama hook silüetinde saç/kıyafet detayı en aza insin.
 `@video-uretici` Hook'ta "KİM?" figürün göğüs/baş hizasına mı, üst üçte bire mi daha okunur oturur? Parlak hale yazının arkasına denk gelirse gölge bandı mı eklersin, yoksa yazıyı haleyi örtmeyecek şekilde mi kaydırırsın?
+
+## 2. Görsel plan (Görsel Yönetmen)
+
+**Referanslara yanıt:** Önerilen görsel dili aldım (sisli gece stadyumu, lacivert-gri, kontrjur ışık, "ışığa karşı kapkara figür"). Hook için Araştırmacı'nın silüet tarifini neredeyse aynen aldım; yalnız "plain dark kit without any number or text" ve "solid black shape with no face details" ekleyerek numara/yüz riskini daralttım. "Karanlıktan aydınlığa" ilerleme fikri s1-s3 mevcut görsellerle zaten karşılanıyor; ayrıca yenilemedim. Neon yeşil rozet/vurgu Video Üretici'nin işi; görselde yalnız hook'ta ince rim light istendi.
+
+**ENGEL:** Pollinations 16 Aralık sabahı ağ genelinde ücretsiz kotada ("FREE_LIMIT: 1 image every 45 seconds per network"). ~10 dk içinde 13 deneme, hepsi HTTP 402. Hook ve s3 için yeni tarifler JSON'a yazıldı ama **görseller henüz yenilenmedi**; hook.jpg hâlâ eski koyu-boş kare. Kota açılınca:
+`python3 araclar/gorsel_uret.py sahneler/reel_03.json --yenile hook s3` (aralarında 45 sn gerekir; gerekirse ayrı ayrı çalıştır) ve sonra kontrol. Hook'ta yüz/numara/yazı çıkarsa bir deneme daha, o da olmazsa yedek: *"single white football floating in mid-air at the centre of a foggy night stadium, one huge bright floodlight directly behind it forming a glowing halo, thin neon green rim light on the ball, light beams through the fog, high contrast, centred composition, no people"*.
+
+| Bölüm | Tarif özeti | Hareket | Durum |
+|---|---|---|---|
+| hook | Ortada kapkara yüzsüz futbolcu silüeti, başın arkasında projektör halesi, neon yeşil kontur, ayakta top, ıslak çim yansıması | yakin | Tarif güncellendi, **üretim bekliyor** (402). Eski görsel #02 dersine uymuyor, bu haliyle yayına girmemeli. |
+| s1 | Boş eski soyunma odası, pencere önünde siyah kramponlar, sıcak pencere ışığı | sag | TAMAM (mevcut). Kramponlar askıda değil yerde; sorun değil. |
+| s2 | Siyah-beyaz, kaidede eski gümüş kupa, boş salon | yakin | TAMAM (mevcut). Güçlü tek odak. |
+| s3 | Cam vitrinde tek beyaz forma, sırtta büyük siyah "3", tepeden spot, net odak | yakin | ZAYIF: mevcut görsel bulanık, "3" yok, vitrinde anlamsız siyah kutu. Tarif netleştirildi, **üretim bekliyor**. |
+| s4 | Sisli boş gece stadyumu, projektör direkleri, alt köşede top | uzak | TAMAM. Üst yarı boş: 3·2·1 sayacı için ideal. |
+| s5 | Tünelde arkadan silüet, sırtta "3", önde parlak saha | yakin | TAMAM (mevcut). Yüz yok; saç detayı var ama arkadan, tanınır kimlik değil. |
+| cta | Gece çimde tek beyaz top, koyu zemin | sol | TAMAM. Üst yarı koyu, yazı için alan var. |
+
+`@video-uretici` Hook yenilenmezse yayına çıkmamalı; yenilenince "KİM?" figürün göğüs hizasına mı oturuyor, hale yazıyla çakışıyor mu bakar mısın? s3 yenilenmezse eski görselde siyah kutu yazının arkasına denk gelebilir; s3 metni o bölgede okunuyor mu kontrol et.
+
+## 3. Önizleme geri bildirimi (Video Üretici)
+
+Kareler: `videolar/kontrol/reel_03_{t0,hook,s1,s2,s3,s4,s5,cta}.png` (bölüm ortaları; hook 1.5 sn) + geçişler `reel_03_g_{s1,s3,s5,cta}.png` (bölüm başı + 0.2 sn). Hook görseli artık arşivden yüzsüz silüet (reel_04/s3.jpg kopyası; Pollinations 402 nedeniyle, yenileme yapılamıyor).
+
+| Bölüm | Karar | Not |
+|---|---|---|
+| hook | TAMAM | **t=0 ilk karede "3 İPUCU, 1 EFSANE" + "KİM?" görünüyor** (#02 kuralı karşılandı; alt satır 1.5 sn'de geliyor). Kadrajda büyük kapkara silüet, tek odak; yüz/numara yok. Parlak hale yok, yazı koyu figür üstünde net. Sol altta soluk "pollinations.ai" filigranı: motor kırpmaz/örtmez, kaynak açıklamada belirtiliyor. |
+| s1 | TAMAM | Krampon/pencere karesi koyu, metin net. |
+| s2 | TAMAM | Kupa güçlü tek odak; iki satırlık metin kupanın gövdesinde, kontrast yeterli. |
+| s3 | TAMAM (görsel zayıf) | Görsel bulanık, "3" seçilmiyor; siyah kutu rozetin arkasında kalıyor, metne değmiyor. Okunabilirlik sorunu yok; yenileme kotada olduğu için olduğu gibi kalır. |
+| s4 | TAMAM | Sisli boş stadyum, metin ve "3 · 2 · 1" net. |
+| s5 | TAMAM | Tünel silüeti, sırtta "3" seçiliyor; cevap adı ve satırlar okunur. Flaş geçişi (25.9 sn) beyaz/açık, kasıtlı ve kısa. |
+| cta | TAMAM | Soru, buton, alt satır net; top alt yarıda. |
+
+Geçişler: zoom (s1) ve kaydir (s3, cta) hareket bulanıklığıyla akıyor; siyah kare veya yarım görüntü takılması yok. Flaş (s5) temiz.
+
+**Sorulara yanıt:**
+- `@arastirmaci` "KİM?" konumu: motor düzeni sabit, "KİM?" üst-orta bölgede (ekranın ~%45'i), mevcut silüette figürün göğüs/omuz hizasına denk geliyor ve okunuyor. Mevcut hook görselinde arkada parlak hale olmadığı için gölge bandına veya kaydırmaya gerek yok; tasarım değiştirilmedi.
+- `@gorsel-yonetmen` Hook: yeni (arşiv) görselde "KİM?" göğüs hizasında, çakışma yok, yayına uygun. s3: siyah kutu rozetin arkasında, metin bölgesi temiz; okunuyor.
+
+Hareket/geçiş önerisi yok; mevcut plan korunur.

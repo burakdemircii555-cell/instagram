@@ -8,7 +8,8 @@
     "gorsel_tarif": "completely black featureless silhouette of an anonymous football player standing at the centre of a foggy night stadium pitch, front view, strongly backlit by one huge bright white floodlight directly behind his head forming a glowing halo, thin neon green rim light on shoulders and arms, ball at his feet, wet grass reflecting the light toward the camera, plain dark kit without any number or text, solid black shape with no face details, high contrast, centred vertical composition, medium shot",
     "hareket": "yakin",
     "gorsel_tohum": 1095,
-    "gorsel": "gorseller/reel_03/hook.jpg"
+    "gorsel": "gorseller/reel_03/hook.jpg",
+    "gorsel_not": "Pollinations kotası (402) nedeniyle reel_04/s3.jpg (kendi üretimimiz, yüzsüz silüet) yeniden kullanıldı."
   },
   "sahneler": [
     {
@@ -18,7 +19,7 @@
       "satir2": "25 sezon TEK bir kulüpte oynadı.",
       "alt_bilgi": "1985 - 2009",
       "ses": "İlk ipucu: yirmi beş sezon boyunca hiç kulüp değiştirmedi.",
-      "sure": 4.52,
+      "sure": 4.55,
       "gorsel_tarif": "old pair of black football boots hanging by their laces from a wooden peg in an empty vintage dressing room, warm window light, close-up",
       "hareket": "sag",
       "gorsel_tohum": 4706,
@@ -32,7 +33,7 @@
       "satir2": "40 yıl sonra, aynı kulüpte, sıra ondaydı.",
       "alt_bilgi": "İKİSİ DE KAPTAN · 1963 / 2003",
       "ses": "Babası Avrupa Kupası'nı kaptan olarak kaldırdı. Kırk yıl sonra, aynı kulüpte, o da.",
-      "sure": 6.13,
+      "sure": 6.17,
       "gorsel_tarif": "vintage black and white archival photo look, an old silver European trophy on a pedestal in an empty dim museum hall, soft side light, eye level",
       "hareket": "yakin",
       "gorsel_tohum": 2487,
@@ -46,8 +47,8 @@
       "satir2": "Oğulları A takımda oynarsa giyebilir.",
       "alt_bilgi": "3 NUMARA · 2009",
       "ses": "Son ipucu: forması emekliye ayrıldı. Ancak oğulları A takımda oynarsa giyebilir.",
-      "sure": 6.4,
-      "gorsel_tarif": "plain white football shirt with a large number 3 on the back hanging alone inside a glass display frame on a dark wall, spotlight from above, front angle",
+      "sure": 6.25,
+      "gorsel_tarif": "plain white football shirt with a large black number 3 printed on the back, hanging alone on a hanger inside a glass display case on a dark wall, single spotlight from above, sharp focus, front angle, nothing else in the case",
       "hareket": "yakin",
       "gorsel_tohum": 6617,
       "gorsel": "gorseller/reel_03/s3.jpg",
@@ -74,7 +75,7 @@
       "satir2": "5 kez Avrupa Kupası / Şampiyonlar Ligi!",
       "alt_bilgi": "1989 · 1990 · 1994 · 2003 · 2007",
       "ses": "Cevap: Paolo Maldini! Milan'la tam beş kez Avrupa'nın zirvesine çıktı.",
-      "sure": 5.59,
+      "sure": 5.6,
       "gorsel_tarif": "black and white silhouette of a footballer seen from behind wearing a shirt with number 3, standing in a stadium tunnel facing the bright pitch, back view, no face visible",
       "hareket": "yakin",
       "gorsel_tohum": 2422,
@@ -93,7 +94,13 @@
     "gorsel": "gorseller/reel_03/cta.jpg",
     "gecis": "kaydir"
   },
-  "sure_hook": 4.63,
-  "sure_cta": 4.94,
-  "ses_dosyasi": "reel_03_ses.wav"
+  "sure_hook": 4.73,
+  "sure_cta": 4.98,
+  "ses_dosyasi": "reel_03_mix.wav",
+  "ses_konusma": "reel_03_ses.wav",
+  "ses_motoru": "piper",
+  "muzik": {
+    "ruh": "gerilim",
+    "seviye": 0.18
+  }
 }
