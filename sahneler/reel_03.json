@@ -5,7 +5,7 @@
     "vurgu": "KİM?",
     "alt": "3 ipucunda bilemezsen futbolsever değilsin.",
     "ses": "Üç ipucu, tek efsane. Bakalım kaçıncısında bileceksin.",
-    "gorsel_tarif": "single white football glowing under one spotlight beam on a dark empty floor with light smoke, no people, minimal composition, front angle",
+    "gorsel_tarif": "completely black featureless silhouette of an anonymous football player standing at the centre of a foggy night stadium pitch, front view, strongly backlit by one huge bright white floodlight directly behind his head forming a glowing halo, thin neon green rim light on shoulders and arms, ball at his feet, wet grass reflecting the light toward the camera, plain dark kit without any number or text, solid black shape with no face details, high contrast, centred vertical composition, medium shot",
     "hareket": "yakin",
     "gorsel_tohum": 1095,
     "gorsel": "gorseller/reel_03/hook.jpg"
@@ -22,7 +22,8 @@
       "gorsel_tarif": "old pair of black football boots hanging by their laces from a wooden peg in an empty vintage dressing room, warm window light, close-up",
       "hareket": "sag",
       "gorsel_tohum": 4706,
-      "gorsel": "gorseller/reel_03/s1.jpg"
+      "gorsel": "gorseller/reel_03/s1.jpg",
+      "gecis": "zoom"
     },
     {
       "rozet": "İPUCU 2",
@@ -35,7 +36,8 @@
       "gorsel_tarif": "vintage black and white archival photo look, an old silver European trophy on a pedestal in an empty dim museum hall, soft side light, eye level",
       "hareket": "yakin",
       "gorsel_tohum": 2487,
-      "gorsel": "gorseller/reel_03/s2.jpg"
+      "gorsel": "gorseller/reel_03/s2.jpg",
+      "gecis": "kaydir"
     },
     {
       "rozet": "İPUCU 3",
@@ -48,7 +50,8 @@
       "gorsel_tarif": "plain white football shirt with a large number 3 on the back hanging alone inside a glass display frame on a dark wall, spotlight from above, front angle",
       "hareket": "yakin",
       "gorsel_tohum": 6617,
-      "gorsel": "gorseller/reel_03/s3.jpg"
+      "gorsel": "gorseller/reel_03/s3.jpg",
+      "gecis": "kaydir"
     },
     {
       "rozet": "?",
@@ -61,7 +64,8 @@
       "gorsel_tarif": "large empty floodlit stadium at night with fog, a single football on the centre spot, suspenseful mood, wide low angle",
       "hareket": "uzak",
       "gorsel_tohum": 1972,
-      "gorsel": "gorseller/reel_03/s4.jpg"
+      "gorsel": "gorseller/reel_03/s4.jpg",
+      "gecis": "glitch"
     },
     {
       "rozet": "CEVAP",
@@ -74,7 +78,8 @@
       "gorsel_tarif": "black and white silhouette of a footballer seen from behind wearing a shirt with number 3, standing in a stadium tunnel facing the bright pitch, back view, no face visible",
       "hareket": "yakin",
       "gorsel_tohum": 2422,
-      "gorsel": "gorseller/reel_03/s5.jpg"
+      "gorsel": "gorseller/reel_03/s5.jpg",
+      "gecis": "flas"
     }
   ],
   "cta": {
@@ -85,7 +90,8 @@
     "gorsel_tarif": "white football resting on the white touchline of a dark grass pitch at night under a single spotlight, no people, minimal composition, low angle",
     "hareket": "sol",
     "gorsel_tohum": 2974,
-    "gorsel": "gorseller/reel_03/cta.jpg"
+    "gorsel": "gorseller/reel_03/cta.jpg",
+    "gecis": "kaydir"
   },
   "sure_hook": 4.63,
   "sure_cta": 4.94,
