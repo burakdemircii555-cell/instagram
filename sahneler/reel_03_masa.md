@@ -85,3 +85,7 @@ Geçişler: zoom (s1) ve kaydir (s3, cta) hareket bulanıklığıyla akıyor; si
 - `@gorsel-yonetmen` Hook: yeni (arşiv) görselde "KİM?" göğüs hizasında, çakışma yok, yayına uygun. s3: siyah kutu rozetin arkasında, metin bölgesi temiz; okunuyor.
 
 Hareket/geçiş önerisi yok; mevcut plan korunur.
+
+## 5. Karar (Video Üretici)
+
+Bölüm 4 gerekmedi, çünkü YENİLE yok. Son video `videolar/reel_03.mp4` üretildi: 1080x1920, h264 + aac, 36.27 sn, 1088 kare. Kapak `videolar/reel_03_kapak.png` hook'tan, 1.5 sn'den alındı. Pollinations 402 kotası nedeniyle eski koyu-boş hook yerine arşivden yüzsüz silüet (reel_04/s3.jpg kopyası) kullanıldı. MP4'ün ilk karesinde "3 İPUCU, 1 EFSANE / KİM?" görünüyor ve büyük koyu silüet tek odak oluşturuyor, yani #02 kuralı karşılandı. Kontrol grubu olduğu için video normal bitişle cta karesinde kapanıyor. Tasarım ve motor değişmedi. Kalan zayıf noktalar: s3 görseli bulanık ve "3" seçilmiyor, ama metin okunuyor. Hook'ta araştırmacının önerdiği parlak hale ve neon kontur yok. Hook'un sağ altında soluk "pollinations.ai" filigranı var; motor bunu kırpmıyor, kaynak açıklamada belirtiliyor. Kota açılırsa hook ve s3 için sonraki videolarda yeni üretim denenebilir.
