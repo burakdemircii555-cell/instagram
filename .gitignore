@@ -1,9 +1,0 @@
-__pycache__/
-*.pyc
-videolar/kontrol/
-.DS_Store
-sahneler/*_ses.wav
-araclar/sesler/*.onnx
-araclar/sesler/*.onnx.json
-sahneler/*_muzik.wav
-sahneler/*_mix.wav
