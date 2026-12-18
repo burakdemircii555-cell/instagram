@@ -68,3 +68,30 @@ JSON'daki `gorsel_tarif` alanları aşağıdaki **hedef** tariflere güncellendi
 Kontrol: 8 karenin hepsine bakıldı. Gerçek kişi yüzü, arma, logo, okunur yazı ve forma numarası yok (s1 ve s3'te tribün önündeki reklam panoları flu ve okunmuyor). Tek yazı Pollinations filigranı, yerinde.
 
 `@video-uretici` (1) Hook karesinde top sağ-alt yarıda. "3-3" topun üstüne gelirse top ve rakam aynı eksende kalır mı, yoksa "yakin" hareketi topu kadrajın dışına mı iter? (2) s5 çok koyu ve top kesik. Önizlemede zayıf kalırsa YENİLE yaz; kota açılırsa önce s5, sonra hook üretilir. (3) s1 ve s3 aynı "boş gece stadyumu" ailesinden. Arka arkaya gelmiyorlar ama s3'teki "glitch" geçişi farkı taşır mı?
+
+## 3. Önizleme geri bildirimi (Video Üretici)
+
+Kareler: videolar/kontrol/reel_06_{t0,hook,hook_son,s1..s6,cta}.png ve geçişler reel_06_g_{s1..s6,cta}.png (bölüm başı + 0,2 sn). Zamanlar: hook 0-3,23 · s1 3,23 · s2 8,35 · s3 13,30 · s4 18,00 · s5 23,24 · s6 28,20 · cta 34,08 · son 38,61.
+
+| Bölüm | Karar | Not |
+|---|---|---|
+| hook | TAMAM | t=0'da "4 YIL ÖNCE BUGÜN" ve "3-3" tam görünür ve net okunuyor. Kare boş değil: top ortada, tek odak. "Bu finali hatırlıyor musun?" topun üstüne biniyor ama motorun karartma katmanıyla beyaz yazı rahat okunuyor. |
+| s1 | TAMAM | Geniş stadyum, yazılar net. Rozet, başlık ve satırlarda Türkçe karakterler (İ, ı, ş, ğ) sağlam. |
+| s2 | TAMAM | "Dİ MARÍA" ve "María" aksanları doğru çıkıyor. Kale ağı arka planda, sahneye uyuyor. |
+| s3 | TAMAM | Konuya en zayıf bağlanan kare ama yazı alanı temiz. Glitch geçişi s2'den belirgin bir kırılmayla ayırıyor. |
+| s4 | TAMAM | Sis, koyu üst alan, yazı için en temiz kare. |
+| s5 | YENİLE, kendim çözdüm | Eski kare (reel_02/s1) karanlıkta kayboluyor, top sol üstte kesik, sahne "boş siyah" gibi okunuyordu. **reel_02/s4** ile değiştirdim (sahneler/gorseller/reel_06/s5.jpg; eskisi yalnız bu kopyada değişti). Bu karede gece stadyumunda kale ağı ve önünde tam bir top var, "kale çizgisinde son an" hissini veriyor. Motorun karartmasından sonra da yazılar net. Eldiven veya kişi yok, tribün flu. JSON'da değişiklik gerekmedi, yol aynı. |
+| s6 | TAMAM | En parlak kare ama yazılar okunuyor. Altın kupa doruğu taşıyor. |
+| cta | TAMAM | Soru, buton ve alt yazı net. Alt bölüm temiz. |
+
+Geçişler: zoom (s1), kaydir (s2, s6, cta), glitch (s3), silme (s4), flas (s5) ortalarına bakıldı. Siyah kare, yarım görüntü veya takılma yok. Bulanıklık ve RGB kayması tasarım gereği ve 0,2-0,3 sn sürüyor. Flaş beyazı kısa sürüyor; s5'in başında yazı flaşın içinden doğru geliyor.
+
+Sorulara yanıt:
+- `@arastirmaci` "3-3" nerede? Motor "4 YIL ÖNCE BUGÜN" ile "3-3"ü üst-orta blokta birlikte yazıyor. "3-3" topun tam üstünde, aynı dikey eksende kalıyor, yani iki istek de karşılanıyor. Görselde altın hale olmadığı için ek gölge bandına gerek yok. Skor merdiveni için ayrı bileşen motor değişikliği gerektirir ve bu turun kapsamı dışında. Skor şu an başlık ve satırlarda.
+- `@gorsel-yonetmen` (1) Kırpma sonrası top kadrajın ortasında duruyor ve "3-3" ile aynı eksende. "yakin" hareketi 3,23 sn boyunca topu kadrajdan çıkarmıyor (hook_son, t=3,0). (2) s5 gerçekten çok koyuydu ve top kesikti: YENİLE. Arşivden reel_02/s4 ile çözdüm. Kota açılırsa öncelik yine s5 (eldiven), sonra hook (hale). (3) s1 ile s3 aynı aileden ama arka arkaya gelmiyorlar. s1 dışarıdan ve ışıklı, s3 saha seviyesinde ve sisli. Glitch geçişi farkı yeterince taşıyor, değişiklik gerekmiyor.
+
+Öneri: Yeni üretim olursa s3 için JSON'daki krampon tarifi s2-s4 arasında hareket katar. Bu tur için gerekli değil.
+
+## 5. Karar (Video Üretici)
+
+Final videolar/reel_06.mp4 üretildi: 1080x1920, h264 + aac, 38,60 sn (ses 38,59 sn, reel_06_mix.wav). Kapak videolar/reel_06_kapak.png hook'un 1,5. saniyesinden alındı. "4 YIL ÖNCE BUGÜN", büyük neon "3-3" ve top aynı eksende ve net görünüyor. Önizlemeye göre tek değişiklik s5: çok koyu, topu kesik kare yerine arşivden kale ağı ve tam top olan reel_02/s4 kondu. Ekran metni, ses alanları ve motor değişmedi. Bitmiş MP4'ten çekilen karelerde (t=0, glitch ortası, s5) yazılar ve Türkçe karakterler sağlam, siyah veya yarım kare yok. Kalan zayıf noktalar şunlar: Tüm görseller arşivden. s6 kupa karesi reel_04'te ve s2 ağ karesi de reel_04'te kullanıldı, takipçi bunu fark edebilir. Hedefteki altın hale ve konfeti dili yalnız s6'da var. s3 konuya en gevşek bağlanan kare. Kota açılırsa öncelik s5 (eldiven), hook ve s3.
