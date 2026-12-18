@@ -3,12 +3,13 @@
 #   python3 araclar/gorsel_uret.py sahneler/reel_XX.json --yenile s3 # bir bölümü yeni tohumla yeniden üret
 # Her bölümdeki (hook, sahneler[i], cta) "gorsel_tarif" (İngilizce prompt) okunur, görsel
 # sahneler/gorseller/reel_XX/<bolum>.jpg olarak kaydedilir ve JSON'a "gorsel" yolu yazılır.
-# Not: ücretsiz sürüm görsele "pollinations.ai" filigranı koyar; yayın açıklamasında kaynak belirtilir.
+# Not: ücretsiz sürüm görsele "pollinations.ai" filigranı koyar; filigran gizlenmez, yayın açıklamasında kaynak belirtilir.
+# Ücretsiz sınır ağ başına 45 sn'de 1 görseldir; araç istekler arasında 50 sn bekler, sınırı aşmaya çalışmaz.
 import argparse, json, os, sys, time, urllib.parse, urllib.request, zlib
 
-URL = "https://image.pollinations.ai/prompt/{p}?width=1080&height=1920&nologo=true&seed={s}&model=flux"
+URL = "https://image.pollinations.ai/prompt/{p}?width=1080&height=1920&seed={s}&model=flux"
 STIL = (", cinematic photorealistic sports photography, dramatic lighting, shallow depth of field, "
-        "vertical 9:16 composition, no text, no letters, no logos, no watermark, no identifiable faces")
+        "vertical 9:16 composition, no text, no letters, no logos, no identifiable faces")
 
 
 def indir(tarif, tohum, hedef):
@@ -25,7 +26,7 @@ def indir(tarif, tohum, hedef):
             return
         except Exception as e:
             print(f"  deneme {deneme + 1} başarısız: {e}")
-            time.sleep(8 * (deneme + 1))
+            time.sleep(60)  # ücretsiz sınır: ağ başına 45 sn'de 1 görsel
     sys.exit(f"görsel indirilemedi: {hedef}")
 
 
@@ -53,7 +54,7 @@ def main():
         indir(b["gorsel_tarif"], tohum, yol)
         b["gorsel"] = os.path.relpath(yol, jdir)
         kaydet(a.json, spec)  # her görselden sonra kaydet: sonraki biri başarısız olsa da kayıt kaybolmaz
-        time.sleep(3)  # ücretsiz servise nazik ol
+        time.sleep(50)  # ücretsiz sınıra uy (45 sn'de 1 görsel)
     kaydet(a.json, spec)
     print("tamam:", klasor)
 
